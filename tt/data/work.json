@@ -1,0 +1,7 @@
+[
+  {"city": "chicago", "lines": ["green", "pink"], "from": "2026-10-13", "to": "2026-10-25", "id": "lake-street-bridge-2026",
+   "headline": "Lake Street bridge closed for replacement. Green Line trains run Harlem/Lake to Clinton and Clark/Lake to the South Side, with shuttle buses between Clinton and Clark/Lake. Pink Line trains run 54th/Cermak to Racine on the Blue Line and do not go around the Loop.",
+   "impact": "Planned Work",
+   "source": "https://www.transitchicago.com/cdot-and-cta-prepare-for-temporary-lake-street-bridge-closure-for-major-replacement-work/",
+   "note": "Added by hand from CTA's announcement, for the days before we recorded CTA's planned work alerts."}
+]

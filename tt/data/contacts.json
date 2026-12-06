@@ -1,0 +1,812 @@
+{
+ "_about": "Where riders can ask for better service, for the 'Ask for better service' section on each city page and the full page. Every link is to the agency or government body itself. 'form' is what the copy button opens. Check by hand when an agency changes its site. Keep wording neutral.",
+ "as_of": "October 2026",
+ "as_of_ja": "2026年10月",
+ "outside": [
+  {
+   "id": "hongkong",
+   "who": "MTR, Hong Kong",
+   "who_ja": "香港のMTR",
+   "fact": "Reported 99.9% of passenger journeys on time in 2025. Its own pledge is 99.5%, and its operating agreement with the government sets a minimum of 99.0%.",
+   "fact_ja": "2025年の定時運行率は99.9%。自ら掲げる目標は99.5%で、政府との運営協定では最低99.0%と定められています。",
+   "short": "Hong Kong's MTR reported 99.9% of passenger journeys on time in 2025, against a minimum of 99.0% set by its agreement with the government.",
+   "short_ja": "香港のMTRは、2025年の定時運行率を99.9%と報告しています（政府との協定で定める最低水準は99.0%）。",
+   "sources": [
+    [
+     "MTR Corporation Annual Report 2025, operating performance",
+     "https://www.mtr.com.hk/archive/corporate/en/investor/annual2025/E11.pdf"
+    ]
+   ],
+   "topics": [
+    "ontime"
+   ]
+  },
+  {
+   "id": "singapore",
+   "who": "Land Transport Authority, Singapore",
+   "who_ja": "シンガポール陸上交通庁（LTA）",
+   "fact": "Publishes rail reliability every month, for the whole network and for each line, including how many delays lasted longer than 30 minutes.",
+   "fact_ja": "鉄道の信頼性を、全体と路線ごとに毎月公表しています。30分を超えた遅れの件数も含みます。",
+   "short": "Singapore's Land Transport Authority publishes reliability figures every month for each line.",
+   "short_ja": "シンガポールの陸上交通庁は、路線ごとの信頼性の数字を毎月公表しています。",
+   "sources": [
+    [
+     "LTA: Introducing monthly rail reliability reports (October 2025)",
+     "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/10/news-releases/introducing_monthly_rail_reliability_reports.html"
+    ]
+   ],
+   "topics": [
+    "alerts"
+   ]
+  },
+  {
+   "id": "london",
+   "who": "Transport for London",
+   "who_ja": "ロンドン交通局（TfL）",
+   "fact": "Refunds the fare when a Tube or DLR journey is delayed by 15 minutes or more. Riders claim within 28 days.",
+   "fact_ja": "地下鉄（チューブ）やDLRの移動が15分以上遅れた場合、運賃を払い戻します。請求は28日以内です。",
+   "short": "Transport for London refunds the fare when a Tube journey is delayed by 15 minutes or more.",
+   "short_ja": "ロンドン交通局は、地下鉄の移動が15分以上遅れると運賃を払い戻します。",
+   "sources": [
+    [
+     "TfL: Tube and DLR delays",
+     "https://tfl.gov.uk/fares/refunds-and-replacements/tube-and-dlr-delays"
+    ]
+   ],
+   "topics": [
+    "ontime"
+   ],
+   "cid": "london"
+  },
+  {
+   "id": "copenhagen",
+   "who": "Copenhagen Metro",
+   "who_ja": "コペンハーゲン・メトロ",
+   "fact": "99.3% of departures were on time in 2025, worked out every day by comparing planned and actual departures at every station. It runs 24 hours a day.",
+   "fact_ja": "2025年の定時発車率は99.3%。全駅の予定と実際の発車を毎日照らし合わせて算出しています。24時間運行です。",
+   "short": "Copenhagen Metro reported 99.3% of departures on time in 2025, checked every day at every station.",
+   "short_ja": "コペンハーゲン・メトロは、2025年の定時発車率を99.3%と報告しています（全駅で毎日確認）。",
+   "sources": [
+    [
+     "Metroselskabet: Operational stability of the Metro",
+     "https://metroselskabet.dk/en/about-us/about-the-metro/operational-stability-of-the-metro/"
+    ],
+    [
+     "Copenhagen Metro (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Copenhagen_Metro"
+    ]
+   ],
+   "topics": [
+    "ontime",
+    "delivered"
+   ]
+  },
+  {
+   "id": "tokyometro",
+   "topics": [
+    "alerts"
+   ],
+   "who": "Tokyo Metro",
+   "who_ja": "東京メトロ",
+   "fact": "Posts a delay certificate online for every delay of 5 minutes or more, by line and time of day, and keeps 35 days of them.",
+   "fact_ja": "5分以上の遅れについて、路線と時間帯ごとの遅延証明書をウェブに掲載し、35日分を公開しています。",
+   "short": "Tokyo Metro posts a delay certificate online for every delay of 5 minutes or more, by line and time of day.",
+   "short_ja": "東京メトロは、5分以上の遅れについて、路線と時間帯ごとの遅延証明書をウェブに掲載しています。",
+   "sources": [
+    [
+     "Tokyo Metro: delay certificates, Marunouchi Line",
+     "https://www.tokyometro.jp/delay/history/marunouchi.html"
+    ]
+   ]
+  },
+  {
+   "id": "toei",
+   "cid": "tokyo",
+   "topics": [
+    "alerts"
+   ],
+   "who": "Toei Subway, Tokyo",
+   "who_ja": "都営地下鉄",
+   "fact": "Posts a delay certificate online for every delay of 5 minutes or more, and keeps each one up for 35 days.",
+   "fact_ja": "5分以上の遅れについて遅延証明書をウェブに掲載し、35日間公開しています。",
+   "short": "Toei Subway in Tokyo posts a delay certificate online for every delay of 5 minutes or more.",
+   "short_ja": "都営地下鉄は、5分以上の遅れについて遅延証明書をウェブに掲載しています。",
+   "sources": [
+    [
+     "Toei: 遅延証明書",
+     "https://www.kotsu.metro.tokyo.jp/subway/schedule/delay.html"
+    ]
+   ]
+  },
+  {
+   "id": "jrcentral",
+   "topics": [
+    "ontime"
+   ],
+   "who": "Tokaido Shinkansen, Japan",
+   "who_ja": "東海道新幹線",
+   "fact": "Central Japan Railway reports an average delay of 1.6 minutes per train in fiscal 2023, counting delays from natural disasters, across 372 trains a day.",
+   "fact_ja": "JR東海は、2023年度の1列車あたりの平均遅延を1.6分と公表しています（自然災害による遅れを含む、1日372本）。",
+   "short": "Central Japan Railway reports the Tokaido Shinkansen's average delay at 1.6 minutes per train, natural disasters included.",
+   "short_ja": "JR東海は、東海道新幹線の1列車あたりの平均遅延を1.6分と公表しています（自然災害による遅れを含む）。",
+   "sources": [
+    [
+     "JR Central: About the Shinkansen",
+     "https://global.jr-central.co.jp/en/company/about_shinkansen"
+    ]
+   ]
+  },
+  {
+   "id": "sbb",
+   "topics": [
+    "ontime",
+    "delivered"
+   ],
+   "who": "Swiss Federal Railways",
+   "who_ja": "スイス連邦鉄道（SBB）",
+   "fact": "Reported 94.1% of passenger trains on the federal network on time in 2025, a record.",
+   "fact_ja": "2025年、国の路線網を走る旅客列車の94.1%が定時で、過去最高でした。",
+   "short": "Swiss Federal Railways reported a record 94.1% of passenger trains on time in 2025.",
+   "short_ja": "スイス連邦鉄道は、2025年の旅客列車の定時率を過去最高の94.1%と報告しています。",
+   "sources": [
+    [
+     "Le News: Swiss railways set a new punctuality record (January 2026)",
+     "https://lenews.ch/2026/01/28/swiss-railways-set-a-new-punctuality-record/"
+    ]
+   ]
+  }
+ ],
+ "cities": {
+  "chicago": {
+   "short": "CTA",
+   "short_ja": "CTA",
+   "form": "https://www.transitchicago.com/feedback/",
+   "groups": {
+    "agency": [
+     {
+      "name": "CTA feedback form",
+      "name_ja": "CTAのフィードバックフォーム",
+      "url": "https://www.transitchicago.com/feedback/",
+      "text": "Comments, complaints and suggestions. Phone 1-888-YOUR-CTA (1-888-968-7282).",
+      "text_ja": "意見、苦情、提案を受け付けています。電話：1-888-YOUR-CTA（1-888-968-7282）。"
+     }
+    ],
+    "board": [
+     {
+      "name": "Chicago Transit Board: public comment",
+      "name_ja": "シカゴ交通委員会：パブリックコメント",
+      "url": "https://www.transitchicago.com/board/publiccommentprocess/",
+      "text": "The board meets on the second Wednesday of each month at 10:00. Up to five speakers get three minutes each. Send the signed speaker form by 10:00 the day before. Written comments are due two days before.",
+      "text_ja": "毎月第2水曜日の10:00に開催。発言は1回最大5人、各3分。署名した発言申込書を前日10:00までに提出します。書面の意見は2日前までです。"
+     },
+     {
+      "name": "Meeting dates and agendas",
+      "name_ja": "会議の日程と議題",
+      "url": "https://www.transitchicago.com/agendas-minutes/",
+      "text": "Dates can change, so check before you go.",
+      "text_ja": "日程は変わることがあるため、事前に確認してください。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "Northern Illinois Transit Authority (NITA)",
+      "name_ja": "北イリノイ交通局（NITA）",
+      "url": "https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials",
+      "text": "Replaced the RTA on September 1, 2026, and oversees the CTA, Metra and Pace. It ties funding to service standards it sets. To comment at a board meeting, email communications@nita.illinois.gov by noon the day before.",
+      "text_ja": "2026年9月1日にRTAに代わって発足し、CTA、Metra、Paceを監督します。自ら定める運行基準に資金を結びつけます。理事会で意見を述べるには、前日正午までにcommunications@nita.illinois.govへメールします。",
+      "sources": [
+       [
+        "Office of the Governor: NITA officially launches",
+        "https://gov-pritzker-newsroom.prezly.com/northern-illinois-transit-authority-nita-officially-launches"
+       ]
+      ]
+     },
+     {
+      "name": "NITA contact",
+      "name_ja": "NITAへの連絡",
+      "url": "https://nita.illinois.gov/contact",
+      "text": "Feedback form, or 312-913-3200 on weekdays.",
+      "text_ja": "フィードバックフォーム、または平日に312-913-3200。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Illinois district locator",
+      "name_ja": "イリノイ州の選挙区検索",
+      "url": "https://elections.il.gov/ElectionOperations/DistrictLocator/DistrictOfficialSearchByAddress.aspx",
+      "text": "Your state senator and representative, and your members of Congress, from your address. The search runs on the state's site.",
+      "text_ja": "住所から州上院議員、州下院議員、連邦議員を調べられます。検索は州のサイトで行います。"
+     },
+     {
+      "name": "Find your alderperson",
+      "name_ja": "市議会議員（区）を調べる",
+      "url": "https://chicago.gov/city/en/depts/mayor/provdrs/your_ward_and_alderman/svcs/find_my_alderman.html",
+      "text": "Your ward and its member of the Chicago City Council.",
+      "text_ja": "あなたの区と、そのシカゴ市議会議員。"
+     }
+    ]
+   }
+  },
+  "newyork": {
+   "short": "the MTA",
+   "short_ja": "MTA",
+   "form": "https://contact.mta.info/s/customer-feedback",
+   "groups": {
+    "agency": [
+     {
+      "name": "MTA customer feedback",
+      "name_ja": "MTAの意見フォーム",
+      "url": "https://contact.mta.info/s/customer-feedback",
+      "text": "Report a problem or make a suggestion. Phone 511 and say \"MTA\" or \"Subways and Buses\".",
+      "text_ja": "問題の報告や提案ができます。電話は511で「MTA」または「Subways and Buses」と言います。"
+     }
+    ],
+    "board": [
+     {
+      "name": "MTA Board: how to comment",
+      "name_ja": "MTA理事会：意見の述べ方",
+      "url": "https://www.mta.info/transparency/board-and-committee-meetings/how-to-comment",
+      "text": "Register online or at 2 Broadway, from 35 to 5 minutes before the meeting starts. Speak in person or online, for two minutes. Comments must be about items on the agenda.",
+      "text_ja": "会議開始の35分前から5分前まで、オンラインまたは2 Broadwayで登録します。対面またはオンラインで2分間。議題に関する発言に限られます。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "Permanent Citizens Advisory Committee to the MTA",
+      "name_ja": "MTA常設市民諮問委員会（PCAC）",
+      "url": "https://pcac.org/",
+      "text": "Riders' councils set up by state law, including the New York City Transit Riders Council. They take rider concerns to the MTA and testify at hearings.",
+      "text_ja": "州法で設けられた利用者の評議会で、ニューヨーク市交通利用者評議会を含みます。利用者の声をMTAに伝え、公聴会で意見を述べます。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Find your state senator",
+      "name_ja": "州上院議員を調べる",
+      "url": "https://www.nysenate.gov/find-my-senator",
+      "text": "The MTA is a state authority, and its budget is set in Albany.",
+      "text_ja": "MTAは州の公社で、予算は州議会で決まります。"
+     },
+     {
+      "name": "New York State Assembly members",
+      "name_ja": "州下院議員の一覧",
+      "url": "https://assembly.ny.gov/mem",
+      "text": "Look up your Assembly member.",
+      "text_ja": "州下院議員を調べられます。"
+     },
+     {
+      "name": "Find your City Council member",
+      "name_ja": "市議会議員を調べる",
+      "url": "https://council.nyc.gov/districts/",
+      "text": "Your New York City Council district.",
+      "text_ja": "ニューヨーク市議会の選挙区。"
+     }
+    ]
+   }
+  },
+  "washington": {
+   "short": "WMATA",
+   "short_ja": "WMATA",
+   "form": "https://wmata.custhelp.com/app/home/",
+   "groups": {
+    "agency": [
+     {
+      "name": "Metro customer comment form",
+      "name_ja": "Metroの意見フォーム",
+      "url": "https://wmata.custhelp.com/app/home/",
+      "text": "Phone 202-GO-METRO (202-466-3876). Weekdays 07:00 to 20:00, weekends 08:00 to 20:00.",
+      "text_ja": "電話：202-GO-METRO（202-466-3876）。平日7:00〜20:00、週末8:00〜20:00。"
+     }
+    ],
+    "board": [
+     {
+      "name": "WMATA Board: public comment",
+      "name_ja": "WMATA理事会：パブリックコメント",
+      "url": "https://www.wmata.com/about/leadership/board-of-directors/public-comment.html",
+      "text": "Sign up at the Board Room before the meeting for two minutes. Or record a comment by 09:00 the Wednesday before: call 202-962-1901, or email a short voice memo or video to speak@wmata.com.",
+      "text_ja": "会議前に理事会室で申し込むと2分間発言できます。または前週の水曜9:00までに録音で：202-962-1901に電話するか、短い音声や動画をspeak@wmata.comへ送ります。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "Who appoints the WMATA Board",
+      "name_ja": "WMATA理事の任命",
+      "url": "https://www.wmata.com/about/leadership/board-of-directors.html",
+      "text": "Members are appointed by DC, by Maryland's Washington Suburban Transit Commission, by the Northern Virginia Transportation Commission, and by the federal government.",
+      "text_ja": "理事は、ワシントンD.C.、メリーランド州のワシントン郊外交通委員会、北バージニア交通委員会、連邦政府が任命します。"
+     },
+     {
+      "name": "Northern Virginia Transportation Commission",
+      "name_ja": "北バージニア交通委員会（NVTC）",
+      "url": "https://novatransit.org/wmata/",
+      "text": "Appoints Virginia's members of the WMATA Board and reports on Metro for Virginia.",
+      "text_ja": "バージニア州のWMATA理事を任命し、州としてMetroを報告しています。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "DC Council",
+      "name_ja": "ワシントンD.C.議会",
+      "url": "https://dccouncil.gov/",
+      "text": "One member for each ward, plus at-large members. The Council appoints one of DC's WMATA Board members.",
+      "text_ja": "区ごとの議員と全域選出の議員がいます。議会はD.C.のWMATA理事の1人を任命します。"
+     },
+     {
+      "name": "Maryland: find your legislators",
+      "name_ja": "メリーランド州議員を調べる",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Members/District",
+      "text": "Your state senator and delegates, from your address.",
+      "text_ja": "住所から州上院議員と州下院議員を調べられます。"
+     },
+     {
+      "name": "Virginia: Who's My Legislator",
+      "name_ja": "バージニア州議員を調べる",
+      "url": "https://whosmy.virginiageneralassembly.gov/",
+      "text": "Your state senator and delegate, from your address.",
+      "text_ja": "住所から州上院議員と州下院議員を調べられます。"
+     }
+    ]
+   }
+  },
+  "sanfrancisco": {
+   "short": "BART",
+   "short_ja": "BART",
+   "form": "https://www.bart.gov/contact/comments",
+   "groups": {
+    "agency": [
+     {
+      "name": "BART comment form",
+      "name_ja": "BARTの意見フォーム",
+      "url": "https://www.bart.gov/contact/comments",
+      "text": "Choose Complaint, Comment or Question.",
+      "text_ja": "「苦情」「意見」「質問」から選びます。"
+     }
+    ],
+    "board": [
+     {
+      "name": "BART Board meetings",
+      "name_ja": "BART理事会",
+      "url": "https://bart.legistar.com/Calendar.aspx",
+      "text": "Attend in person or on Zoom. Each agenda has the link and call-in number for public comment.",
+      "text_ja": "対面またはZoomで参加できます。各議題に、パブリックコメント用のリンクと電話番号があります。"
+     },
+     {
+      "name": "Contact the Board",
+      "name_ja": "理事会への連絡",
+      "url": "https://www.bart.gov/about/bod/contact",
+      "text": "Comment on an agenda item or write to the directors.",
+      "text_ja": "議題への意見や、理事への手紙。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "Metropolitan Transportation Commission",
+      "name_ja": "メトロポリタン交通委員会（MTC）",
+      "url": "https://mtc.ca.gov/",
+      "text": "The Bay Area's regional transportation agency. It allocates state and regional funds to BART and the other operators.",
+      "text_ja": "ベイエリアの広域交通機関で、州や地域の資金をBARTなどの事業者に配分します。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Your BART director",
+      "name_ja": "あなたの選挙区のBART理事",
+      "url": "https://www.bart.gov/about/bod/districts",
+      "text": "BART's nine directors are elected, one from each district. The district maps show whose district you live in.",
+      "text_ja": "BARTの理事9人は選挙区ごとに選ばれています。地図で自分の選挙区を確認できます。"
+     },
+     {
+      "name": "California: look up my representatives",
+      "name_ja": "カリフォルニア州議員を調べる",
+      "url": "https://www.ca.gov/lookup-my-representatives/",
+      "text": "Your state senator, Assembly member and member of Congress.",
+      "text_ja": "州上院議員、州下院議員、連邦下院議員を調べられます。"
+     }
+    ]
+   }
+  },
+  "boston": {
+   "short": "the MBTA",
+   "short_ja": "MBTA",
+   "form": "https://www.mbta.com/customer-support",
+   "groups": {
+    "agency": [
+     {
+      "name": "MBTA customer support",
+      "name_ja": "MBTAのお客様窓口",
+      "url": "https://www.mbta.com/customer-support",
+      "text": "The \"Email us\" form takes complaints, comments and questions. Phone 617-222-3200, weekdays 06:30 to 20:00.",
+      "text_ja": "「Email us」フォームで苦情、意見、質問を受け付けています。電話：617-222-3200（平日6:30〜20:00）。"
+     }
+    ],
+    "board": [
+     {
+      "name": "MBTA Board of Directors",
+      "name_ja": "MBTA理事会",
+      "url": "https://www.mbta.com/leadership/mbta-board-directors",
+      "text": "Sign up at the Board Room to speak in person. Or email publiccomment@dot.state.ma.us, or leave a voice message at 617-222-3337 by 10:30 on the meeting day.",
+      "text_ja": "対面で発言するには理事会室で申し込みます。またはpubliccomment@dot.state.ma.usへメールするか、会議当日10:30までに617-222-3337へ音声メッセージを残します。",
+      "sources": [
+       [
+        "MBTA Board meeting agenda, November 2025",
+        "https://www.mass.gov/doc/joint-meeting-of-the-mbta-board-and-the-massdot-board-of-directors-agenda-112025/download"
+       ]
+      ]
+     }
+    ],
+    "oversight": [
+     {
+      "name": "Joint Committee on Transportation",
+      "name_ja": "州議会 交通合同委員会",
+      "url": "https://malegislature.gov/Committees/Detail/J27",
+      "text": "The state legislature's committee that handles bills about the MBTA. It holds public hearings.",
+      "text_ja": "MBTAに関する法案を扱う州議会の委員会で、公聴会を開いています。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Find my legislator",
+      "name_ja": "州議員を調べる",
+      "url": "https://malegislature.gov/Search/FindMyLegislator",
+      "text": "Your state senator and representative. The MBTA is a state authority.",
+      "text_ja": "州上院議員と州下院議員を調べられます。MBTAは州の公社です。"
+     }
+    ]
+   }
+  },
+  "sydney": {
+   "short": "Transport for NSW",
+   "short_ja": "ニューサウスウェールズ州交通局",
+   "form": "https://transportnsw.info/feedback",
+   "groups": {
+    "agency": [
+     {
+      "name": "Transport for NSW feedback",
+      "name_ja": "州交通局の意見フォーム",
+      "url": "https://transportnsw.info/feedback",
+      "text": "Feedback, questions and complaints for Sydney Trains and Sydney Metro.",
+      "text_ja": "シドニー・トレインズとシドニー・メトロへの意見、質問、苦情。"
+     }
+    ],
+    "board": [
+     {
+      "name": "NSW Parliament inquiries open for submissions",
+      "name_ja": "州議会の調査（意見募集中）",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiries-open-for-submission",
+      "text": "Sydney Trains and Sydney Metro don't hold public board meetings. Parliament's committees take written submissions from anyone when an inquiry is open.",
+      "text_ja": "シドニー・トレインズとシドニー・メトロは公開の理事会を開いていません。州議会の委員会は、調査の募集期間中に誰からでも書面の意見を受け付けます。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "NSW Ombudsman",
+      "name_ja": "ニューサウスウェールズ州オンブズマン",
+      "url": "https://www.ombo.nsw.gov.au/welcome-to-the-complaints-portal",
+      "text": "Takes complaints about NSW government agencies, including Transport for NSW, after you've raised the problem with the agency.",
+      "text_ja": "州交通局を含む州政府機関への苦情を受け付けます。先に機関そのものに申し出ておく必要があります。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Find my electorate",
+      "name_ja": "選挙区を調べる",
+      "url": "https://elections.nsw.gov.au/elections/find-my-electorate",
+      "text": "Your state electorate from your address. Its member of the Legislative Assembly is your local MP.",
+      "text_ja": "住所から州の選挙区を調べられます。その選挙区の下院議員が地元の議員です。"
+     }
+    ]
+   }
+  },
+  "tokyo": {
+   "short": "Toei",
+   "short_ja": "東京都交通局",
+   "form": "https://kotsu-center-koe.metro.tokyo.lg.jp/s/",
+   "form_lang": "ja",
+   "groups": {
+    "agency": [
+     {
+      "name": "Toei opinion form (Japanese)",
+      "name_ja": "都営交通 ご意見・ご要望フォーム",
+      "url": "https://kotsu-center-koe.metro.tokyo.lg.jp/s/",
+      "text": "Toei Customer Center: 03-3816-5700, every day 09:00 to 20:00. For English, call 03-3816-5711.",
+      "text_ja": "都営交通お客様センター：03-3816-5700（毎日9:00〜20:00、ご意見・ご要望は3番）。外国語は03-3816-5711。",
+      "sources": [
+       [
+        "Toei: お問い合わせ",
+        "https://www.kotsu.metro.tokyo.jp/enq/index.html"
+       ]
+      ]
+     }
+    ],
+    "board": [
+     {
+      "name": "Petition the Tokyo Metropolitan Assembly (陳情)",
+      "name_ja": "都議会への陳情",
+      "url": "https://www.gikai.metro.tokyo.lg.jp/petition/download/guide01.pdf",
+      "text": "Toei is run by the Tokyo Metropolitan Government, so there is no separate public board. Anyone can submit a written request (陳情) to the Assembly, in Japanese, in person or by mail. Names and addresses appear in the public record.",
+      "text_ja": "都営地下鉄は東京都が運営しており、別の公開理事会はありません。陳情は誰でも提出でき、議員の紹介は不要です。日本語の書面を持参か郵送で提出します。氏名と住所は公開の記録に載ります。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "Tokyo Metropolitan Assembly",
+      "name_ja": "東京都議会",
+      "url": "https://www.gikai.metro.tokyo.lg.jp/",
+      "text": "The Assembly's Public Enterprises Committee (公営企業委員会) oversees the Bureau of Transportation. Its meetings are open to the public.",
+      "text_ja": "都議会の公営企業委員会が交通局を所管しています。委員会は傍聴できます。"
+     },
+     {
+      "name": "Tokyo citizens' voice (都民の声)",
+      "name_ja": "都民の声",
+      "url": "https://www.metro.tokyo.lg.jp/tosei/iken-sodan/otoiawase/madoguchi/koe/",
+      "text": "Proposals and opinions to the Tokyo Metropolitan Government, passed to the bureau concerned.",
+      "text_ja": "都政への提言・意見・要望の窓口です。関係する局に伝えられます。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Tokyo Metropolitan Assembly members",
+      "name_ja": "都議会議員",
+      "url": "https://www.gikai.metro.tokyo.lg.jp/",
+      "text": "Members are elected by district (選挙区), usually your ward or city.",
+      "text_ja": "議員は選挙区ごとに選ばれます。多くは区や市が選挙区です。"
+     }
+    ]
+   }
+  },
+  "yokohama": {
+   "short": "the Transportation Bureau",
+   "short_ja": "横浜市交通局",
+   "form": "https://shinsei.city.yokohama.lg.jp/cu/141003/ea/residents/procedures/apply/00a82ca0-810d-4787-8034-a31ed27f7ac2/start",
+   "form_lang": "ja",
+   "groups": {
+    "agency": [
+     {
+      "name": "Transportation Bureau inquiry form (Japanese)",
+      "name_ja": "交通局 お問合せフォーム",
+      "url": "https://www.city.yokohama.lg.jp/kotsu/toiawase/toiawase/toiawase.html",
+      "text": "Questions, opinions and requests about the subway and city buses. Yokohama City Call Center: 045-664-2525, every day 08:00 to 21:00.",
+      "text_ja": "地下鉄・市営バスへの質問、意見、要望。横浜市コールセンター：045-664-2525（毎日8:00〜21:00）。"
+     }
+    ],
+    "board": [
+     {
+      "name": "Petition the Yokohama City Council (陳情)",
+      "name_ja": "横浜市会への陳情",
+      "url": "https://www.city.yokohama.lg.jp/shikai/seigan-chinjo/chinjo.html",
+      "text": "The subway is run by the city, so there is no separate public board. Anyone can submit a written request (陳情) in Japanese, by mail, in person or online, with a copy of ID.",
+      "text_ja": "地下鉄は市が運営しており、別の公開理事会はありません。陳情は誰でも、日本語の書面と本人確認書類の写しで、郵送、持参、オンラインのいずれかで提出できます。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "Water and Transportation Committee (水道・交通委員会)",
+      "name_ja": "水道・交通委員会",
+      "url": "https://www.city.yokohama.lg.jp/shikai/",
+      "text": "The City Council committee that oversees the Transportation Bureau.",
+      "text_ja": "交通局を所管する市会の委員会です。"
+     },
+     {
+      "name": "Proposals to the city (市民からの提案)",
+      "name_ja": "市民からの提案",
+      "url": "https://www.city.yokohama.lg.jp/kocho/teian.html",
+      "text": "Proposals and opinions to the City of Yokohama.",
+      "text_ja": "横浜市への提案や意見の窓口です。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "City Council members by ward",
+      "name_ja": "選挙区別の市会議員",
+      "url": "https://www.city.yokohama.lg.jp/shikai/giin/kubetsu/index.html",
+      "text": "Members are elected by ward (区).",
+      "text_ja": "議員は区ごとに選ばれます。"
+     }
+    ]
+   }
+  },
+  "london": {
+   "short": "TfL",
+   "short_ja": "TfL",
+   "form": "https://tfl.gov.uk/help-and-contact/contact-dlr",
+   "groups": {
+    "agency": [
+     {
+      "name": "TfL contact form (Tube and stations)",
+      "name_ja": "TfLの問い合わせフォーム（地下鉄・駅）",
+      "url": "https://tfl.gov.uk/help-and-contact/contact-dlr",
+      "text": "Comments and complaints about the Tube. Refunds have their own form. TfL Customer Services: 0343 222 1234.",
+      "text_ja": "地下鉄への意見や苦情。払い戻しは別のフォームです。TfLカスタマーサービス：0343 222 1234。"
+     },
+     {
+      "name": "Refunds for Tube delays of 15 minutes or more",
+      "name_ja": "15分以上の遅れの払い戻し",
+      "url": "https://tfl.gov.uk/fares/refunds-and-replacements/tube-and-dlr-delays",
+      "text": "Claim within 28 days.",
+      "text_ja": "28日以内に請求します。"
+     }
+    ],
+    "board": [
+     {
+      "name": "TfL Board meetings",
+      "name_ja": "TfL理事会",
+      "url": "https://tfl.gov.uk/corporate/publications-and-reports/board-papers",
+      "text": "Held in public and webcast live. Papers and minutes are published.",
+      "text_ja": "公開で開催され、ライブ配信されます。資料と議事録が公開されています。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "London TravelWatch",
+      "name_ja": "ロンドン・トラベルウォッチ",
+      "url": "https://www.londontravelwatch.org.uk/appealing-your-complaint/",
+      "text": "The transport watchdog. If TfL's answer to a complaint doesn't resolve it, you can appeal here. Phone 0203 176 2999, weekdays 09:00 to 17:00.",
+      "text_ja": "交通の監視機関です。TfLの回答に納得できない苦情は、ここに申し立てできます。電話：0203 176 2999（平日9:00〜17:00）。"
+     },
+     {
+      "name": "London Assembly Transport Committee",
+      "name_ja": "ロンドン議会 交通委員会",
+      "url": "https://www.london.gov.uk/about-us/london-assembly/london-assembly-committees/transport-committee",
+      "text": "Investigates TfL and the Tube in public meetings, and takes written and spoken evidence from the public.",
+      "text_ja": "公開の会議でTfLと地下鉄を調査し、市民から書面や口頭の意見を受け付けています。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Find your London Assembly Member",
+      "name_ja": "ロンドン議会議員を調べる",
+      "url": "https://www.london.gov.uk/about-us/londonassembly/meetings/mgFindMember.aspx",
+      "text": "The Assembly holds the Mayor, who chairs TfL, to account.",
+      "text_ja": "議会は、TfLの議長を務めるロンドン市長を監視しています。"
+     },
+     {
+      "name": "Find your MP",
+      "name_ja": "国会議員を調べる",
+      "url": "https://members.parliament.uk/FindYourMP",
+      "text": "Your Member of Parliament, from your postcode.",
+      "text_ja": "郵便番号から下院議員を調べられます。"
+     }
+    ]
+   }
+  },
+  "atlanta": {
+   "short": "MARTA",
+   "short_ja": "MARTA",
+   "form": "https://itsmarta.com/tplecrmcontact-v2.aspx",
+   "groups": {
+    "agency": [
+     {
+      "name": "MARTA customer comment form",
+      "name_ja": "MARTAの意見フォーム",
+      "url": "https://itsmarta.com/tplecrmcontact-v2.aspx",
+      "text": "Comments and complaints about trains and stations. MARTA Customer Service: 404-848-5000, weekdays 08:00 to 17:00.",
+      "text_ja": "列車や駅への意見や苦情。MARTAカスタマーサービス：404-848-5000（平日8:00〜17:00）。"
+     }
+    ],
+    "board": [
+     {
+      "name": "MARTA Board of Directors meetings",
+      "name_ja": "MARTA理事会",
+      "url": "https://itsmarta.com/public-hearings-meetings.aspx",
+      "text": "Meeting dates and public hearings. Board agendas and documents are published. To reach the board: marta.board@itsmarta.com.",
+      "text_ja": "会議の日程と公聴会。理事会の議題と資料が公開されています。理事会への連絡：marta.board@itsmarta.com。"
+     }
+    ],
+    "oversight": [
+     {
+      "name": "MARTOC (Georgia General Assembly)",
+      "name_ja": "MARTOC（ジョージア州議会）",
+      "url": "https://www.legis.ga.gov/committees/house/119",
+      "text": "The Metropolitan Atlanta Rapid Transit Overview Committee, the state legislature's committee that oversees MARTA's budget.",
+      "text_ja": "MARTAの予算を監視する州議会の委員会（メトロポリタン・アトランタ高速交通監視委員会）。"
+     },
+     {
+      "name": "Atlanta-Region Transit Link Authority (ATL)",
+      "name_ja": "アトランタ地域交通連携機構（ATL）",
+      "url": "https://atltransit.ga.gov/",
+      "text": "The state authority that plans and funds transit across the Atlanta region. Its board meets in public.",
+      "text_ja": "アトランタ地域全体の公共交通を計画し、資金を配分する州の機関。理事会は公開で開かれます。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Atlanta City Council",
+      "name_ja": "アトランタ市議会",
+      "url": "https://citycouncil.atlantaga.gov/how-do-i/contacts",
+      "text": "The city appoints members of MARTA's board. Contacts for every council member.",
+      "text_ja": "市はMARTA理事会の理事を任命しています。各市議会議員の連絡先。"
+     },
+     {
+      "name": "Find your Georgia legislators",
+      "name_ja": "ジョージア州議会議員を調べる",
+      "url": "https://openstates.org/find_your_legislator/",
+      "text": "Your state representative and senator, from your address.",
+      "text_ja": "住所から州下院議員と州上院議員を調べられます。"
+     }
+    ]
+   }
+  },
+  "denver": {
+   "short": "RTD",
+   "short_ja": "RTD",
+   "form": "https://www.rtd-denver.com/community/customer-comments",
+   "groups": {
+    "agency": [
+     {
+      "name": "RTD customer comment form",
+      "name_ja": "RTDの意見フォーム",
+      "url": "https://www.rtd-denver.com/community/customer-comments",
+      "text": "Questions, suggestions and complaints. RTD Customer Care: 303-299-6000, weekdays 06:00 to 20:00, Saturday 09:00 to 18:00.",
+      "text_ja": "質問、提案、苦情。RTDカスタマーケア：303-299-6000（平日6:00〜20:00、土曜9:00〜18:00）。"
+     }
+    ],
+    "board": [
+     {
+      "name": "RTD Board meetings",
+      "name_ja": "RTD理事会の会議",
+      "url": "https://rtd.iqm2.com/Citizens/Default.aspx",
+      "text": "The Board's calendar, agendas and how to join remotely.",
+      "text_ja": "理事会の日程、議題、オンラインでの参加方法。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Find your RTD Director",
+      "name_ja": "自分の地区のRTD理事を調べる",
+      "url": "https://www.rtd-denver.com/about-rtd/board-of-directors",
+      "text": "RTD's 15 Directors are elected by district, so one of them answers to you. The page has a district lookup and an address that reaches every Director.",
+      "text_ja": "RTDの15人の理事は地区ごとの選挙で選ばれます。このページで自分の地区を調べられ、全理事に届く連絡先もあります。"
+     },
+     {
+      "name": "Find your Colorado legislators",
+      "name_ja": "コロラド州議会議員を調べる",
+      "url": "https://leg.colorado.gov/find-my-legislator",
+      "text": "Your state representative and senator, from your address. The legislature sets the law RTD operates under.",
+      "text_ja": "住所から州下院議員と州上院議員を調べられます。州議会はRTDの根拠となる法律を定めています。"
+     }
+    ]
+   }
+  },
+  "minneapolis": {
+   "short": "Metro Transit",
+   "short_ja": "メトロトランジット",
+   "form": "https://www.metrotransit.org/comment",
+   "groups": {
+    "agency": [
+     {
+      "name": "Metro Transit customer experience form",
+      "name_ja": "メトロトランジットの意見フォーム",
+      "url": "https://www.metrotransit.org/comment",
+      "text": "Report problems with service, vehicles or stations. Customer Relations: 612-373-3333, option 3, weekdays 08:00 to 16:30.",
+      "text_ja": "運行、車両、駅の問題を報告できます。カスタマーリレーションズ：612-373-3333（オプション3、平日8:00〜16:30）。"
+     }
+    ],
+    "board": [
+     {
+      "name": "Metropolitan Council meetings",
+      "name_ja": "メトロポリタン・カウンシルの会議",
+      "url": "https://metrocouncil.org/About-Us/Who-We-Are/Get-involved.aspx",
+      "text": "Metro Transit is run by the Metropolitan Council. Its meetings are open to the public, and time is set aside at each full Council meeting for comments. Public comment line: 651-602-1500.",
+      "text_ja": "メトロトランジットはメトロポリタン・カウンシルが運営しています。会議は公開で、全体会議の冒頭に意見を述べる時間があります。意見受付電話：651-602-1500。"
+     }
+    ],
+    "elected": [
+     {
+      "name": "Find your Metropolitan Council member",
+      "name_ja": "メトロポリタン・カウンシルの委員を調べる",
+      "url": "https://metrocouncil.org/About-Us/CouncilMembers.aspx",
+      "text": "Each of the 16 members represents a district and is appointed by the governor.",
+      "text_ja": "16人の委員はそれぞれ地区を代表し、州知事が任命します。"
+     },
+     {
+      "name": "Find your Minnesota legislators",
+      "name_ja": "ミネソタ州議会議員を調べる",
+      "url": "https://www.leg.mn.gov/leg/FAQ/faq.aspx?id=46",
+      "text": "Your state representative and senator, from your address. The legislature funds the Metropolitan Council and sets its rules.",
+      "text_ja": "住所から州下院議員と州上院議員を調べられます。州議会はメトロポリタン・カウンシルの財源と規則を定めています。"
+     }
+    ]
+   }
+  }
+ }
+}

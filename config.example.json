@@ -1,0 +1,63 @@
+{
+  "cities": {
+    "chicago": {
+      "enabled": true,
+      "api_key": "PASTE_YOUR_CTA_TRAIN_TRACKER_KEY_HERE"
+    },
+    "newyork": {
+      "enabled": true
+    },
+    "tokyo": {
+      "enabled": true,
+      "consumer_key": "PASTE_YOUR_ODPT_CONSUMER_KEY_HERE"
+    },
+    "washington": {
+      "enabled": true,
+      "api_key": "PASTE_YOUR_WMATA_API_KEY_HERE"
+    },
+    "sanfrancisco": {
+      "enabled": true
+    },
+    "boston": {
+      "enabled": true
+    },
+    "sydney": {
+      "enabled": true,
+      "api_key": "PASTE_YOUR_TFNSW_API_TOKEN_HERE"
+    },
+    "yokohama": {
+      "enabled": true,
+      "consumer_key": "PASTE_YOUR_ODPT_CONSUMER_KEY_HERE"
+    },
+    "london": {
+      "enabled": true,
+      "api_key": "PASTE_YOUR_TFL_APP_KEY"
+    },
+    "atlanta": {
+      "enabled": true,
+      "api_key": "PASTE_YOUR_MARTA_KEY"
+    },
+    "minneapolis": {
+      "enabled": true
+    },
+    "denver": {
+      "enabled": false
+    }
+  },
+  "collector": {
+    "poll_seconds": 60,
+    "keep_raw_days": 30
+  },
+  "alerts": {
+    "healthcheck_url": "PASTE_HEALTHCHECKS_IO_PING_URL",
+    "email": "PASTE_ALERT_EMAIL"
+  },
+  "site": {
+    "base_url": "https://neon-avocado.com/transit",
+    "out_dir": "site"
+  },
+  "deploy": {
+    "command": "PASTE_DEPLOY_COMMAND (for example: bash deploy/publish.sh, or rsync -a --delete site/ user@host:/var/www/transit/)"
+  },
+  "data_dir": "data"
+}

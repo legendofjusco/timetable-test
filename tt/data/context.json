@@ -1,0 +1,973 @@
+{
+ "_about": "Background and funding facts for the report card. Every value has a source. Update by hand when a source publishes newer figures; keep 'as_of' honest. status: 'value' (a published figure), 'none' (the source says zero), 'not_published' (no regular public figure found).",
+ "fx": {
+  "JPY": 152,
+  "note": "about 152 yen per US dollar, the average for April 2024 to March 2025",
+  "note_ja": "1ドル＝約152円（2024年4月〜2025年3月の平均）",
+  "AUD": 1.543,
+  "note_AUD": "about 1.54 Australian dollars per US dollar, the Australian Taxation Office's average for July 2024 to June 2025",
+  "note_AUD_ja": "1米ドル＝約1.54豪ドル（オーストラリア国税庁による2024年7月〜2025年6月の平均）",
+  "sources_AUD": [
+   [
+    "ATO foreign exchange rates, 2025 financial year",
+    "https://www.ato.gov.au/tax-rates-and-codes/foreign-exchange-rates-annual-2025-financial-year"
+   ]
+  ],
+  "GBP": 0.7825,
+  "note_GBP": "about 1.28 US dollars per pound, the average for calendar year 2024 as published by the Government of Jersey",
+  "note_GBP_ja": "1ポンド＝約1.28米ドル（ジャージー政府が公表する2024年の年間平均）",
+  "sources_GBP": [
+   [
+    "Government of Jersey, average currency exchange rates",
+    "https://www.gov.je/TaxesMoney/IncomeTax/Technical/Guidelines/Pages/AverageCurrencyExchangeRates.aspx"
+   ]
+  ]
+ },
+ "cities": {
+  "chicago": {
+   "opened": {
+    "status": "value",
+    "value": "1892",
+    "detail": "Major rebuilds: the Red Line's Dan Ryan branch (2013) and Red and Purple Modernization Phase One, Lawrence to Bryn Mawr, substantially complete in 2026.",
+    "sources": [
+     [
+      "Chicago 'L' (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Chicago_%22L%22"
+     ],
+     [
+      "Red Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Red_Line_(CTA)"
+     ],
+     [
+      "RPM Phase One reaches substantial completion (Mass Transit, July 2026)",
+      "https://www.masstransitmag.com/rail/infrastructure/news/55388418/fluor-corporation-fluor-corporation-walsh-construction-company-reach-substantial-completion-on-cta-rpm-phase-one-project"
+     ]
+    ],
+    "value_ja": "1892年",
+    "detail_ja": "大規模な改修：レッドラインのダン・ライアン支線（2013年）、レッド・パープル近代化計画の第1期（ローレンス〜ブリンマー間、2026年にほぼ完成）。"
+   },
+   "shared": {
+    "status": "none",
+    "value": "No",
+    "detail": "Only CTA trains run on CTA track.",
+    "sources": [
+     [
+      "Chicago 'L' (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Chicago_%22L%22"
+     ]
+    ],
+    "value_ja": "なし",
+    "detail_ja": "CTAの線路を走るのはCTAの列車だけです。"
+   },
+   "signals": {
+    "status": "value",
+    "value": "Track-circuit signals",
+    "detail": "No CBTC. RPM Phase One added about 18 km of new digital track-circuit signaling.",
+    "sources": [
+     [
+      "RPM Phase One (Mass Transit, July 2026)",
+      "https://www.masstransitmag.com/rail/infrastructure/news/55388418/fluor-corporation-fluor-corporation-walsh-construction-company-reach-substantial-completion-on-cta-rpm-phase-one-project"
+     ]
+    ],
+    "value_ja": "軌道回路式信号",
+    "detail_ja": "CBTCはありません。近代化計画の第1期で、約18 kmに新しいデジタル軌道回路式信号が導入されました。"
+   },
+   "slow_zones": {
+    "status": "value",
+    "value": "17.1% of track",
+    "as_of": "April 2026",
+    "detail": "CTA publishes a slow zone map every month. Down from over 30% in February 2025.",
+    "sources": [
+     [
+      "CTA slow zone map, July 2026",
+      "https://www.transitchicago.com/assets/1/6/Slow_Zone_Map_-_July_2026.pdf"
+     ],
+     [
+      "Slow zones on the Chicago L (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Slow_zones_on_the_Chicago_L"
+     ]
+    ],
+    "value_ja": "線路の17.1%",
+    "detail_ja": "CTAは毎月、徐行区間の地図を公表しています。2025年2月の30%超から減少しました。",
+    "as_of_ja": "2026年4月"
+   },
+   "funding": {
+    "scope": "CTA rail ('L') only",
+    "period": "2024",
+    "currency": "USD",
+    "fares": 163965644,
+    "operating": 835264922,
+    "trips": 127463409,
+    "capital": 590302006,
+    "note": "National Transit Database, heavy rail, report year 2024. Operating costs exclude depreciation, as the NTD reports them. Capital is the sum of the NTD's rail capital categories.",
+    "sources": [
+     [
+      "NTD 2024 agency profile: Chicago Transit Authority",
+      "https://www.transit.dot.gov/sites/fta.dot.gov/files/transit_agency_profile_doc/2024/50066.pdf"
+     ]
+    ],
+    "scope_ja": "CTAの鉄道（L）のみ",
+    "period_ja": "2024年",
+    "note_ja": "全米交通データベース（NTD）、重軌条鉄道、2024年度報告。運営費はNTDの報告どおり減価償却費を含みません。資本支出はNTDの鉄道関連の資本項目の合計です。"
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Frequency ranges",
+    "value_ja": "運転間隔の幅",
+    "detail": "Station timetables give a range, such as \"every 8 to 12 minutes\", not departure times. The exact times exist in the timetable CTA publishes for trip planners.",
+    "detail_ja": "駅の時刻表は「8〜12分ごと」のような幅で示し、発車時刻は載せていません。正確な時刻は、CTAが経路検索向けに公開している時刻表にあります。",
+    "as_of": "June 2025",
+    "as_of_ja": "2025年6月",
+    "sources": [
+     [
+      "CTA Red Line timetable, 79th (eff. 06/25)",
+      "https://www.transitchicago.com/assets/1/6/redtt_79th.pdf"
+     ],
+     [
+      "CTA Red Line timetable, 47th (eff. 06/25)",
+      "https://www.transitchicago.com/assets/1/6/redtt_47th.pdf"
+     ]
+    ]
+   }
+  },
+  "newyork": {
+   "opened": {
+    "status": "value",
+    "value": "1904",
+    "detail": "Modern CBTC signals on the L (2009), 7 (2018) and Queens Boulevard lines (2022). The Second Avenue Subway opened in 2017.",
+    "sources": [
+     [
+      "New York City Subway (Wikipedia)",
+      "https://en.wikipedia.org/wiki/New_York_City_Subway"
+     ],
+     [
+      "Governor Hochul on congestion pricing funded subway projects (Dec 2025)",
+      "https://www.governor.ny.gov/news/governor-hochul-announces-major-congestion-pricing-funded-subway-improvement-projects-moving"
+     ]
+    ],
+    "value_ja": "1904年",
+    "detail_ja": "近代的なCBTC信号をL線（2009年）、7号線（2018年）、クイーンズ・ブルバード線（2022年）に導入。セカンド・アベニュー地下鉄は2017年に開業。"
+   },
+   "shared": {
+    "status": "none",
+    "value": "No",
+    "detail": "Only subway trains run on subway track.",
+    "sources": [
+     [
+      "New York City Subway (Wikipedia)",
+      "https://en.wikipedia.org/wiki/New_York_City_Subway"
+     ]
+    ],
+    "value_ja": "なし",
+    "detail_ja": "地下鉄の線路を走るのは地下鉄の列車だけです。"
+   },
+   "signals": {
+    "status": "value",
+    "value": "Mostly fixed-block signals",
+    "detail": "CBTC on the 7, L and Queens Boulevard (E, F, M, R). The 2025-29 capital plan funds CBTC on eight more lines.",
+    "sources": [
+     [
+      "New York City Subway (Wikipedia)",
+      "https://en.wikipedia.org/wiki/New_York_City_Subway"
+     ],
+     [
+      "Governor Hochul on congestion pricing funded subway projects (Dec 2025)",
+      "https://www.governor.ny.gov/news/governor-hochul-announces-major-congestion-pricing-funded-subway-improvement-projects-moving"
+     ]
+    ],
+    "value_ja": "ほとんどが固定閉そく式信号",
+    "detail_ja": "CBTCは7号線、L線、クイーンズ・ブルバード線（E、F、M、R）で使用。2025〜29年の資本計画で、さらに8路線へのCBTC導入に予算がついています。"
+   },
+   "slow_zones": {
+    "status": "not_published",
+    "value": "Not published",
+    "detail": "We found no regular public report of how much track is under speed restrictions.",
+    "sources": [],
+    "value_ja": "公表なし",
+    "detail_ja": "速度制限がかかっている線路の割合について、定期的な公表は見つかりませんでした。"
+   },
+   "funding": {
+    "scope": "Subway only",
+    "period": "2024",
+    "currency": "USD",
+    "fares": 2891420498,
+    "operating": 6500549691,
+    "trips": 2207269846,
+    "capital": 4118043610,
+    "note": "National Transit Database, heavy rail, report year 2024, same rules as Chicago. Capital is the sum of the NTD's rail capital categories.",
+    "sources": [
+     [
+      "NTD 2024 agency profile: MTA New York City Transit",
+      "https://www.transit.dot.gov/sites/fta.dot.gov/files/transit_agency_profile_doc/2024/20008.pdf"
+     ]
+    ],
+    "scope_ja": "地下鉄のみ",
+    "period_ja": "2024年",
+    "note_ja": "全米交通データベース（NTD）、重軌条鉄道、2024年度報告。シカゴと同じ基準です。資本支出はNTDの鉄道関連の資本項目の合計です。"
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Exact times at key stops",
+    "value_ja": "主要駅の時刻",
+    "detail": "Line timetables list exact times at the main stops along each route (timepoints), not at every station.",
+    "detail_ja": "路線ごとの時刻表に、主要駅（タイムポイント）の正確な時刻を載せています。全駅ではありません。",
+    "as_of": "November 2025",
+    "as_of_ja": "2025年11月",
+    "sources": [
+     [
+      "MTA A train timetable, effective Nov 2, 2025",
+      "https://mta.info/document/9466"
+     ]
+    ]
+   }
+  },
+  "tokyo": {
+   "opened": {
+    "status": "value",
+    "value": "1960",
+    "value_ja": "1960年",
+    "detail": "The Asakusa Line's first section, Oshiage to Asakusabashi, opened in December 1960. The Mita (1968), Shinjuku (1978) and Oedo (1991, completed 2000) lines followed.",
+    "detail_ja": "浅草線の押上〜浅草橋間が1960年12月に開業。その後、三田線（1968年）、新宿線（1978年）、大江戸線（1991年、2000年に全線開業）が続きました。",
+    "sources": [
+     [
+      "Toei Asakusa Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_Asakusa_Line"
+     ],
+     [
+      "Toei Ōedo Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_%C5%8Cedo_Line"
+     ]
+    ]
+   },
+   "shared": {
+    "status": "value",
+    "value": "Yes, on 3 of 4 lines",
+    "value_ja": "あり（4路線中3路線）",
+    "detail": "Asakusa Line trains run through onto Keisei and Keikyu (to both airports), Mita Line trains onto Tokyu and Sotetsu, and Shinjuku Line trains onto Keio, so a problem on another railway can reach the subway. The Oedo Line's linear-motor trains can't run anywhere else.",
+    "detail_ja": "浅草線は京成・京急（両空港方面）、三田線は東急・相鉄、新宿線は京王と直通運転しているため、他社線のトラブルが地下鉄にも及びます。大江戸線はリニアモーター車両のため、他社線には乗り入れられません。",
+    "sources": [
+     [
+      "Toei Asakusa Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_Asakusa_Line"
+     ],
+     [
+      "Toei Mita Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_Mita_Line"
+     ],
+     [
+      "Toei Shinjuku Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_Shinjuku_Line"
+     ],
+     [
+      "Toei Ōedo Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_%C5%8Cedo_Line"
+     ]
+    ]
+   },
+   "signals": {
+    "status": "value",
+    "value": "Cab signals (ATC) on 3 of 4 lines",
+    "value_ja": "4路線中3路線が車内信号（ATC）",
+    "detail": "The Mita and Oedo lines use New CS-ATC (the Oedo with automatic train operation) and the Shinjuku Line D-ATC. The Asakusa Line, shared with other railways' trains, uses C-ATS with trackside signals. No CBTC.",
+    "detail_ja": "三田線と大江戸線は新CS-ATC（大江戸線は自動列車運転装置つき）、新宿線はD-ATCを使用。他社の列車も走る浅草線は、地上信号のC-ATSです。CBTCはありません。",
+    "sources": [
+     [
+      "Toei Mita Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_Mita_Line"
+     ],
+     [
+      "Toei Ōedo Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_%C5%8Cedo_Line"
+     ],
+     [
+      "Toei Shinjuku Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_Shinjuku_Line"
+     ],
+     [
+      "Toei Asakusa Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Toei_Asakusa_Line"
+     ]
+    ]
+   },
+   "slow_zones": {
+    "status": "not_published",
+    "value": "Not published",
+    "detail": "Toei doesn't publish a share of track under speed restrictions.",
+    "sources": [],
+    "value_ja": "公表なし",
+    "detail_ja": "都営地下鉄は、速度制限がかかっている線路の割合を公表していません。"
+   },
+   "funding": {
+    "scope": "Toei Subway",
+    "period": "April 2024 to March 2025",
+    "currency": "JPY",
+    "fares": 135598479272,
+    "operating": 92243137579,
+    "trips": 963879000,
+    "capital": 52744000000,
+    "note": "From Toei's own accounts. Depreciation (47.0 billion yen) is taken out of operating costs to match the US numbers. Rides count each boarding, like the US figures.",
+    "sources": [
+     [
+      "Toei: FY2024 results (令和6年度 決算)",
+      "https://www.kotsu.metro.tokyo.jp/about/information/closing/r06_closing.html"
+     ],
+     [
+      "Toei: subway accounts FY2024 (高速電車事業会計 決算書)",
+      "https://www.kotsu.metro.tokyo.jp/about/information/closing/pdf/r06_closing07.pdf"
+     ]
+    ],
+    "scope_ja": "都営地下鉄",
+    "period_ja": "2024年4月〜2025年3月",
+    "note_ja": "都営地下鉄の決算資料より。米国の数字に合わせ、運営費から減価償却費（470億円）を除いています。乗車人数は米国と同じく、乗車1回ごとに数えています。"
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Exact times",
+    "value_ja": "正確な時刻",
+    "detail": "Every station has a timetable with each departure to the minute.",
+    "detail_ja": "全駅に、発車時刻を分単位で載せた時刻表があります。",
+    "sources": [
+     [
+      "Toei Subway station timetables",
+      "https://www.kotsu.metro.tokyo.jp/subway/timetable2/"
+     ]
+    ]
+   }
+  },
+  "washington": {
+   "opened": {
+    "status": "value",
+    "value": "1976",
+    "detail": "The Red Line opened in March 1976. Major additions since: the Silver Line to Wiehle-Reston East (2014) and on to Dulles Airport and Ashburn (November 2022), and Potomac Yard station (2023).",
+    "sources": [
+     [
+      "Washington Metro (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Washington_Metro"
+     ],
+     [
+      "WMATA opens Silver Line Extension (Mass Transit)",
+      "https://www.masstransitmag.com/rail/article/21287319/wmata-opens-silver-line-extension"
+     ]
+    ],
+    "value_ja": "1976年",
+    "detail_ja": "レッドラインが1976年3月に開業。その後の主な延伸：シルバーラインのウィール・レストン・イースト（2014年）、ダレス空港とアッシュバーンまで（2022年11月）、ポトマック・ヤード駅（2023年）。"
+   },
+   "shared": {
+    "status": "none",
+    "value": "No",
+    "detail": "Only WMATA trains run on WMATA rail track.",
+    "sources": [
+     [
+      "Washington Metro (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Washington_Metro"
+     ]
+    ],
+    "value_ja": "なし",
+    "detail_ja": "WMATAの線路を走るのはWMATAの列車だけです。"
+   },
+   "signals": {
+    "status": "value",
+    "value": "Track-circuit signals, automatic operation",
+    "detail": "No CBTC. Automatic train operation, switched off after the fatal 2009 Red Line crash, returned line by line and covered every line by June 2025.",
+    "sources": [
+     [
+      "WMATA restores ATO to all lines (Railway Age, June 2025)",
+      "https://www.railwayage.com/passenger/rapid-transit/wmata-restores-ato-to-all-lines/"
+     ]
+    ],
+    "value_ja": "軌道回路式信号、自動運転",
+    "detail_ja": "CBTCはありません。2009年のレッドライン死亡事故の後に停止された自動列車運転は、路線ごとに再開され、2025年6月までに全路線に戻りました。"
+   },
+   "slow_zones": {
+    "status": "not_published",
+    "value": "Not published",
+    "detail": "We found no regular public report of how much track is under speed restrictions.",
+    "sources": [],
+    "value_ja": "公表なし",
+    "detail_ja": "速度制限がかかっている線路の割合について、定期的な公表は見つかりませんでした。"
+   },
+   "funding": {
+    "scope": "WMATA rail only",
+    "period": "2024",
+    "currency": "USD",
+    "fares": 301439948,
+    "operating": 1712057631,
+    "trips": 143537550,
+    "capital": 1593699068,
+    "note": "National Transit Database, heavy rail, report year 2024, same rules as Chicago and New York. Capital is the sum of the NTD's rail capital categories.",
+    "sources": [
+     [
+      "NTD 2024 agency profile: Washington Metropolitan Area Transit Authority",
+      "https://www.transit.dot.gov/sites/fta.dot.gov/files/transit_agency_profile_doc/2024/30030.pdf"
+     ]
+    ],
+    "scope_ja": "WMATAの鉄道のみ",
+    "period_ja": "2024年",
+    "note_ja": "全米交通データベース（NTD）、重軌条鉄道、2024年度報告。シカゴ、ニューヨークと同じ基準です。資本支出はNTDの鉄道関連の資本項目の合計です。"
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Frequency",
+    "value_ja": "運転間隔",
+    "detail": "Service is described by how often trains come, such as \"trains every 6 minutes\", not by departure times.",
+    "detail_ja": "運行は「6分ごと」のような運転間隔で示し、発車時刻は示していません。",
+    "as_of": "July 2026",
+    "as_of_ja": "2026年7月",
+    "sources": [
+     [
+      "WMATA service notice, July 2026",
+      "https://www.wmata.com/news/metro-announces-july-4-service-plans.html"
+     ]
+    ]
+   }
+  },
+  "sanfrancisco": {
+   "opened": {
+    "status": "value",
+    "value": "1972",
+    "detail": "The first trains ran on September 11, 1972, with the Transbay Tube following in 1974. Major additions since: SFO and Millbrae (2003), Warm Springs (2017), Antioch (2018) and Berryessa/North San José (2020).",
+    "sources": [
+     [
+      "Bay Area Rapid Transit (Simple English Wikipedia)",
+      "https://simple.wikipedia.com/wiki/Bay_Area_Rapid_Transit"
+     ]
+    ],
+    "value_ja": "1972年",
+    "detail_ja": "1972年9月11日に最初の列車が走り、1974年にトランスベイ・チューブが続きました。その後の主な延伸：SFOとミルブレー（2003年）、ウォーム・スプリングス（2017年）、アンティオック（2018年）、ベリエッサ／ノース・サンノゼ（2020年）。"
+   },
+   "shared": {
+    "status": "none",
+    "value": "No",
+    "detail": "BART runs on its own extra-wide track, so only BART trains can use it.",
+    "sources": [
+     [
+      "Bay Area Rapid Transit (Simple English Wikipedia)",
+      "https://simple.wikipedia.com/wiki/Bay_Area_Rapid_Transit"
+     ]
+    ],
+    "value_ja": "なし",
+    "detail_ja": "BARTは独自の広い軌間の線路を走るため、BARTの列車しか走れません。"
+   },
+   "signals": {
+    "status": "value",
+    "value": "Fixed-block signals, CBTC coming",
+    "detail": "BART is replacing its 50-year-old fixed-block signals with CBTC, rolled out in phases. It aims for 28 trains an hour each way through the Transbay Tube by 2030.",
+    "sources": [
+     [
+      "BART Train Control Modernization",
+      "https://www.bart.gov/node/41126"
+     ],
+     [
+      "BART quarterly capital report, FY26 Q3",
+      "https://www.bart.gov/sites/default/files/2026-07/FY26%20Q3%20%E2%80%93%20BART%20Quarterly%20CPPSR.pdf"
+     ]
+    ],
+    "value_ja": "固定閉そく式信号、CBTC導入予定",
+    "detail_ja": "BARTは50年前の固定閉そく式信号を、段階的にCBTCへ置き換えています。2030年までに、トランスベイ・チューブで片道1時間28本を目指しています。"
+   },
+   "slow_zones": {
+    "status": "not_published",
+    "value": "Not published",
+    "detail": "We found no regular public report of how much track is under speed restrictions.",
+    "sources": [],
+    "value_ja": "公表なし",
+    "detail_ja": "速度制限がかかっている線路の割合について、定期的な公表は見つかりませんでした。"
+   },
+   "funding": {
+    "scope": "BART heavy rail",
+    "period": "2024",
+    "currency": "USD",
+    "fares": 211709150,
+    "operating": 851562085,
+    "trips": 53222212,
+    "capital": 891087890,
+    "note": "National Transit Database, heavy rail, report year 2024, same rules as Chicago and New York. The Antioch trains and the Oakland Airport connector are reported separately and left out. Capital is the sum of the NTD's rail capital categories.",
+    "sources": [
+     [
+      "NTD 2024 agency profile: San Francisco Bay Area Rapid Transit District",
+      "https://www.transit.dot.gov/sites/fta.dot.gov/files/transit_agency_profile_doc/2024/90003.pdf"
+     ]
+    ],
+    "scope_ja": "BARTの重軌条鉄道",
+    "period_ja": "2024年",
+    "note_ja": "全米交通データベース（NTD）、重軌条鉄道、2024年度報告。シカゴ、ニューヨークと同じ基準です。アンティオック線の列車とオークランド空港連絡線は別に報告されているため除いています。資本支出はNTDの鉄道関連の資本項目の合計です。"
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Exact times",
+    "value_ja": "正確な時刻",
+    "detail": "Station timetables list each departure to the minute, with its destination.",
+    "detail_ja": "駅の時刻表に、行き先とともに発車時刻を分単位で載せています。",
+    "sources": [
+     [
+      "BART schedules by station",
+      "https://www.bart.gov/schedules/sfo"
+     ]
+    ]
+   }
+  },
+  "boston": {
+   "opened": {
+    "status": "value",
+    "value": "1897",
+    "detail": "The Tremont Street Subway, now part of the Green Line, opened on September 1, 1897, the first subway in the United States. Most recent addition: the Green Line Extension to Union Square and Medford/Tufts (2022).",
+    "sources": [
+     [
+      "MBTA subway (Wikipedia)",
+      "https://en.wikipedia.org/wiki/MBTA_subway"
+     ]
+    ],
+    "value_ja": "1897年",
+    "detail_ja": "現在のグリーンラインの一部であるトレモント・ストリート地下鉄が1897年9月1日に開業。米国初の地下鉄です。最近の延伸：グリーンラインのユニオン・スクエア、メドフォード／タフツまで（2022年）。"
+   },
+   "shared": {
+    "status": "none",
+    "value": "No",
+    "detail": "Only MBTA subway trains run on subway track.",
+    "sources": [
+     [
+      "MBTA subway (Wikipedia)",
+      "https://en.wikipedia.org/wiki/MBTA_subway"
+     ]
+    ],
+    "value_ja": "なし",
+    "detail_ja": "地下鉄の線路を走るのはMBTAの地下鉄の列車だけです。"
+   },
+   "signals": {
+    "status": "value",
+    "value": "Cab signals, Green Line by sight",
+    "detail": "No CBTC. The Red, Orange and Blue lines use cab signals. The Green Line runs on advisory signals and the driver's eyes. A collision warning system is being added, with automatic braking planned by 2028.",
+    "sources": [
+     [
+      "Green Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Green_Line_(MBTA)"
+     ]
+    ],
+    "value_ja": "車内信号、グリーンラインは目視",
+    "detail_ja": "CBTCはありません。レッド、オレンジ、ブルーの各線は車内信号を使用。グリーンラインは補助的な信号と運転士の目視で運転しています。衝突警報装置を導入中で、2028年までに自動ブレーキも予定されています。"
+   },
+   "slow_zones": {
+    "status": "value",
+    "value": "Few, after 2024 repairs",
+    "as_of": "January 2025",
+    "detail": "The MBTA finished its Track Improvement Program, removing more than 220 speed restrictions since 2023. It posts active restrictions online, but we don't have a current share of track.",
+    "sources": [
+     [
+      "MBTA completes Track Improvement Program (Mass Transit, January 2025)",
+      "https://masstransitmag.com/home/press-release/55252400/massachusetts-department-of-transportation-massdot-mbta-completes-track-improvement-program"
+     ]
+    ],
+    "value_ja": "少数（2024年の補修後）",
+    "detail_ja": "MBTAは線路改良計画を完了し、2023年以降220か所以上の速度制限を解除しました。現在の速度制限はオンラインで公表していますが、線路全体に占める割合はわかりません。",
+    "as_of_ja": "2025年1月"
+   },
+   "funding": {
+    "scope": "MBTA subway (heavy rail and light rail)",
+    "period": "2024",
+    "currency": "USD",
+    "parts": {
+     "heavy rail": {
+      "fares": 137016233,
+      "operating": 406567583,
+      "trips": 84772414,
+      "capital": 590619187
+     },
+     "light rail": {
+      "fares": 52090774,
+      "operating": 265901444,
+      "trips": 36668303,
+      "capital": 146905545
+     }
+    },
+    "note": "National Transit Database, report year 2024, heavy rail (Red, Orange, Blue) plus light rail (Green, Mattapan), same rules as Chicago and New York. Capital is the sum of the NTD's capital categories for those two modes.",
+    "sources": [
+     [
+      "NTD 2024 agency profile: Massachusetts Bay Transportation Authority",
+      "https://www.transit.dot.gov/sites/fta.dot.gov/files/transit_agency_profile_doc/2024/10003.pdf"
+     ]
+    ],
+    "scope_ja": "MBTAの地下鉄（重軌条鉄道と軽軌条鉄道）",
+    "period_ja": "2024年",
+    "note_ja": "全米交通データベース（NTD）、2024年度報告。重軌条鉄道（レッド、オレンジ、ブルー）と軽軌条鉄道（グリーン、マタパン）の合計で、シカゴ、ニューヨークと同じ基準です。資本支出は、この2つの種別のNTD資本項目の合計です。"
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Frequency",
+    "value_ja": "運転間隔",
+    "detail": "Subway schedule pages show how often trains are scheduled to leave, with live arrival times at each station. Printed schedules are at five stations.",
+    "detail_ja": "地下鉄の時刻表ページは、列車がどのくらいの間隔で出るかと、各駅のリアルタイムの到着予定を示します。紙の時刻表は5駅にあります。",
+    "sources": [
+     [
+      "MBTA subway guide",
+      "https://www.mbta.com/guides/subway-guide"
+     ]
+    ]
+   }
+  },
+  "yokohama": {
+   "opened": {
+    "status": "value",
+    "value": "1972",
+    "value_ja": "1972年",
+    "detail": "The Blue Line's first section, Isezakichojamachi to Kamiooka, opened in December 1972. The Green Line opened in 2008. A Blue Line extension to Shin-Yurigaoka is planned for around 2030.",
+    "detail_ja": "ブルーラインの伊勢佐木長者町〜上大岡間が1972年12月に開業。グリーンラインは2008年に開業しました。ブルーラインの新百合ヶ丘への延伸が2030年ごろに予定されています。",
+    "sources": [
+     [
+      "Yokohama Municipal Subway (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Yokohama_Municipal_Subway"
+     ]
+    ]
+   },
+   "shared": {
+    "status": "none",
+    "value": "No",
+    "value_ja": "なし",
+    "detail": "Only Yokohama Municipal Subway trains run on its tracks.",
+    "detail_ja": "線路を走るのは横浜市営地下鉄の列車だけです。",
+    "sources": [
+     [
+      "Yokohama Municipal Subway (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Yokohama_Municipal_Subway"
+     ]
+    ]
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Exact times",
+    "value_ja": "正確な時刻",
+    "detail": "Station timetables list each departure to the minute, in the Transportation Bureau's timetable search.",
+    "detail_ja": "交通局の時刻表検索で、各駅の発車時刻を分単位で示しています。",
+    "sources": [
+     [
+      "Yokohama City Transportation Bureau timetable search",
+      "https://navi.hamabus.city.yokohama.lg.jp/koutuu/smart/diagram/DiagramTop"
+     ]
+    ]
+   },
+   "signals": {
+    "status": "value",
+    "value": "Cab signals (ATC), CBTC under study",
+    "value_ja": "車内信号（ATC）、CBTCを検討中",
+    "detail": "The Blue Line runs on ATC cab signals with automatic train operation (ATO). In 2024 the city asked suppliers about replacing them with CBTC.",
+    "detail_ja": "ブルーラインはATC（車内信号）と自動列車運転装置（ATO）で運行しています。2024年、市はCBTCへの置き換えについて事業者に情報提供を求めました。",
+    "sources": [
+     [
+      "Yokohama City Transportation Bureau: CBTC request for information, July 2024",
+      "https://vi.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2024/RFI/koutuu/CBTCRFI202407.files/0003_20240711.pdf"
+     ]
+    ]
+   },
+   "slow_zones": {
+    "status": "not_published",
+    "value": "Not published",
+    "value_ja": "公表なし",
+    "detail": "The Transportation Bureau doesn't publish a share of track under speed restrictions.",
+    "detail_ja": "横浜市交通局は、速度制限がかかっている線路の割合を公表していません。",
+    "sources": []
+   },
+   "funding": {
+    "scope": "Yokohama Municipal Subway",
+    "scope_ja": "横浜市営地下鉄",
+    "period": "April 2024 to March 2025",
+    "period_ja": "2024年4月〜2025年3月",
+    "currency": "JPY",
+    "fares": 39085000000,
+    "operating": 18059000000,
+    "trips": 228231580,
+    "capital": 16886627000,
+    "note": "From the Transportation Bureau's preliminary FY2024 results. Depreciation and related costs (21.1 billion yen) are taken out of operating costs to match the US numbers. Rides are 625,292 a day, times 365. Capital spending is the FY2024 budget for construction and improvements (16.9 billion yen), as the final figure isn't in the published summary.",
+    "note_ja": "交通局の令和6年度決算（速報）より。米国の数字に合わせ、運営費から減価償却費等（211億円）を除いています。乗車人員は1日625,292人を365倍しています。資本支出は令和6年度予算の建設改良費（169億円）で、決算の数字は公表された概要に載っていないためです。",
+    "sources": [
+     [
+      "Yokohama: FY2024 results, subway (令和6年度決算 速報)",
+      "https://www.city.yokohama.lg.jp/kotsu/kigyo/zaimu/yosan.files/0081_20250819.pdf"
+     ],
+     [
+      "Yokohama: FY2024 ridership (市営交通中期経営計画 振り返り)",
+      "https://www.city.yokohama.lg.jp/shikai/kiroku/katsudo/r7/JohninGSK-R07.files/J-GSK-20250917-kt-1.pdf"
+     ],
+     [
+      "Yokohama: FY2025 budget, with the FY2024 budget (令和7年度予算概要)",
+      "https://www.city.yokohama.lg.jp/city-info/yokohamashi/org/kotsu/yosan/r7yosangaiyou.files/r7yosangaiyou.pdf"
+     ]
+    ]
+   }
+  },
+  "sydney": {
+   "rider_times": {
+    "status": "value",
+    "value": "Exact times for Sydney Trains, frequency for Metro",
+    "value_ja": "シドニー・トレインズは正確な時刻、メトロは運転間隔",
+    "detail": "Sydney Trains line timetables list each departure to the minute. The Metro is described as turn-up-and-go, a train every 4 minutes in the peak.",
+    "detail_ja": "シドニー・トレインズの路線時刻表は発車時刻を分単位で載せています。メトロは「来た電車に乗る」方式とされ、ピーク時は4分ごとと案内しています。",
+    "sources": [
+     [
+      "Sydney Trains T1 Western Line timetable",
+      "https://transportnsw.info/documents/timetables/93-T1-Western-Line-20240819.pdf"
+     ],
+     [
+      "NSW Government, Metro opening, Aug 2024",
+      "https://www.nsw.gov.au/media-releases/historic-day-for-sydney-as-metro-comes-alive-under-city"
+     ]
+    ]
+   },
+   "opened": {
+    "status": "value",
+    "value": "1855",
+    "value_ja": "1855年",
+    "detail": "Sydney's first railway opened in 1855, between Sydney and Granville. Electric suburban trains began in December 1926. The Metro opened in May 2019 and reached Sydenham under the city in August 2024.",
+    "detail_ja": "シドニー初の鉄道は1855年、シドニー〜グランビル間で開業。郊外の電車運転は1926年12月に始まりました。メトロは2019年5月に開業し、2024年8月に都心の地下を通ってシデナムまで延びました。",
+    "sources": [
+     [
+      "Railways in Sydney (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Railways_in_Sydney"
+     ],
+     [
+      "Metro North West & Bankstown Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Metro_North_West_%26_Bankstown_Line"
+     ]
+    ]
+   },
+   "shared": {
+    "status": "value",
+    "value": "Yes, Sydney Trains",
+    "value_ja": "あり（シドニー・トレインズ）",
+    "detail": "Freight trains run over most suburban lines outside peak curfews, and NSW TrainLink intercity and regional trains serve some suburban stations. The Metro runs only Metro trains.",
+    "detail_ja": "貨物列車がピーク時の制限を除いてほとんどの郊外路線を走り、NSWトレインリンクの都市間列車・地方列車も一部の郊外駅に停まります。メトロを走るのはメトロの列車だけです。",
+    "sources": [
+     [
+      "Railways in Sydney (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Railways_in_Sydney"
+     ]
+    ]
+   },
+   "signals": {
+    "status": "value",
+    "value": "Trackside signals, ETCS testing on T4. Metro fully automated",
+    "value_ja": "地上信号（T4でETCSを試験中）、メトロは完全自動運転",
+    "detail": "Sydney Trains is replacing its lineside signals with ETCS Level 2, starting with sections of the T4 line now in testing, with no dates yet for other lines. The Metro runs fully automated trains.",
+    "detail_ja": "シドニー・トレインズは地上信号をETCSレベル2に置き換えており、まずT4線の一部区間で試験中です。ほかの路線の時期は未定です。メトロは完全自動運転の列車です。",
+    "as_of": "November 2025",
+    "as_of_ja": "2025年11月",
+    "sources": [
+     [
+      "Railway Gazette, November 2025",
+      "https://www.railwaygazette.com/australia/2025/11/29/australia-untangling-sydneys-complex-suburban-network/"
+     ],
+     [
+      "Metro North West & Bankstown Line (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Metro_North_West_%26_Bankstown_Line"
+     ]
+    ]
+   },
+   "slow_zones": {
+    "status": "not_published",
+    "value": "Not published",
+    "value_ja": "公表なし",
+    "detail": "We found no regular public report of how much track is under speed restrictions.",
+    "detail_ja": "速度制限がかかっている線路の割合について、定期的な公表は見つかりませんでした。",
+    "sources": []
+   },
+   "funding": {
+    "scope": "Sydney Trains only",
+    "scope_ja": "シドニー・トレインズのみ",
+    "period": "July 2024 to June 2025",
+    "period_ja": "2024年7月〜2025年6月",
+    "currency": "AUD",
+    "fares": 872200000,
+    "operating": 5053816000,
+    "trips": 302000000,
+    "capital": null,
+    "capital_note": "Sydney Trains' own capital spending is mostly leases. Track, signals and new trains are funded through Transport for NSW, so there's no figure comparable with the other cities.",
+    "capital_note_ja": "シドニー・トレインズ自身の資本支出は大半がリースです。線路・信号・新車両はニューサウスウェールズ州交通局を通じて賄われるため、他都市と比べられる数字がありません。",
+    "note": "From Sydney Trains' 2024 to 2025 annual report: passenger revenue $872.2 million, expenses $5,376.4 million, less depreciation (about 6% of expenses) to match the US numbers, and over 302 million journeys, intercity included. The Metro is a separate operator and isn't included.",
+    "note_ja": "シドニー・トレインズの2024〜2025年度年次報告より。旅客収入8億7,220万豪ドル、費用53億7,640万豪ドルから、米国の数字に合わせて減価償却費（費用の約6%）を除き、利用は都市間列車を含む3億200万回以上。メトロは別の事業者のため含みません。",
+    "sources": [
+     [
+      "Sydney Trains Annual Report 2024 to 2025, Volume 1",
+      "https://www.transport.nsw.gov.au/system/files/media/documents/2025/sydney-trains-annual-report-2024%E2%80%9325-volume-1.pdf"
+     ]
+    ]
+   }
+  },
+  "london": {
+   "opened": {
+    "status": "value",
+    "value": "1863",
+    "value_ja": "1863年",
+    "detail": "The Metropolitan Railway opened on 10 January 1863, the world's first underground passenger railway.",
+    "detail_ja": "メトロポリタン鉄道が1863年1月10日に開業。世界初の地下旅客鉄道です。",
+    "sources": [
+     [
+      "London Underground (Wikipedia)",
+      "https://en.wikipedia.org/wiki/London_Underground"
+     ]
+    ]
+   },
+   "shared": {
+    "status": "value",
+    "value": "Yes, on 3 lines",
+    "value_ja": "あり（3路線）",
+    "detail": "Chiltern Railways trains share Metropolitan line track between Harrow-on-the-Hill and Amersham. The Bakerloo line shares track with London Overground north of Queen's Park. The District line runs over main line track to Wimbledon and Richmond, and a few South Western Railway trains use it between Wimbledon and East Putney.",
+    "detail_ja": "チルターン鉄道の列車が、ハロー・オン・ザ・ヒル〜アマーシャム間でメトロポリタン線の線路を共用しています。ベーカールー線はクイーンズ・パーク以北でロンドン・オーバーグラウンドと線路を共用。ディストリクト線はウィンブルドン、リッチモンド方面で本線の線路を走り、ウィンブルドン〜イースト・パトニー間はサウス・ウェスタン鉄道の列車も少数使用します。",
+    "sources": [
+     [
+      "London Underground (Wikipedia)",
+      "https://en.wikipedia.org/wiki/London_Underground"
+     ]
+    ]
+   },
+   "signals": {
+    "status": "value",
+    "value": "Mixed, upgrades under way",
+    "value_ja": "路線により異なる（更新中）",
+    "detail": "Signalling has been replaced on the Victoria, Jubilee and Northern lines, and the Central line has a system installed to allow automatic train operation. The Circle, District, Hammersmith & City and Metropolitan lines are being resignalled for automatic operation. The Bakerloo and Piccadilly lines are still waiting for new signalling.",
+    "detail_ja": "ヴィクトリア線、ジュビリー線、ノーザン線は信号を更新済みで、セントラル線には自動運転に対応した装置が設置されています。サークル線、ディストリクト線、ハマースミス&シティ線、メトロポリタン線は自動運転に向けて信号を更新中。ベーカールー線とピカデリー線は新しい信号の導入待ちです。",
+    "sources": [
+     [
+      "London Underground (Wikipedia)",
+      "https://en.wikipedia.org/wiki/London_Underground"
+     ]
+    ]
+   },
+   "slow_zones": {
+    "status": "not_published",
+    "value": "Not published",
+    "value_ja": "公表なし",
+    "detail": "We found no regular public figure for how much track is under speed restrictions. Reporting in September 2026 cited 30 to 40 incidents a week in which a speed restriction delayed passengers by at least two minutes.",
+    "detail_ja": "速度制限がかかっている線路の割合について、定期的な公表は見つかりませんでした。2026年9月の報道によると、速度制限で乗客が2分以上遅れた事例は週30〜40件です。",
+    "sources": [
+     [
+      "London Underground delays rise as renewals backlog reaches £6.5 billion (ianVisits, September 2026)",
+      "https://ianvisits.co.uk/articles/london-underground-delays-rise-as-renewals-backlog-reaches-6-5-billion-92669"
+     ]
+    ]
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Last trains, full timetable as data",
+    "value_ja": "終電の時刻、全時刻表はデータで公開",
+    "as_of": "November 2026",
+    "as_of_ja": "2026年11月",
+    "detail": "TfL's station pages list the last departures in each direction. The full timetable, with every train's times, is published as open data, which is what we grade against.",
+    "detail_ja": "TfLの駅のページには、方面ごとの最終列車の時刻が載っています。全列車の時刻を含む時刻表はオープンデータとして公開されており、本サイトはこれと照合しています。",
+    "sources": [
+     [
+      "TfL station page: Mansion House",
+      "https://www.tfl.gov.uk/tube/stop/940GZZLUMSH/mansion-house-underground-station"
+     ]
+    ]
+   },
+   "funding": {
+    "scope": "London Underground only",
+    "scope_ja": "ロンドン地下鉄のみ",
+    "period": "April 2024 to March 2025",
+    "period_ja": "2024年4月〜2025年3月",
+    "currency": "GBP",
+    "fares": 2632000000,
+    "operating": 2374000000,
+    "trips": 1216000000,
+    "capital": 912000000,
+    "note": "From TfL's quarterly performance report for the fourth quarter of 2024/25: passenger income £2,632 million, operating cost £2,374 million, 1,216 million journeys, and capital of £455 million in renewals plus £457 million in new capital investment. The report doesn't say whether operating cost includes depreciation, so this may not match the US numbers exactly.",
+    "note_ja": "TfLの2024/25年度第4四半期業績報告より。旅客収入26億3,200万ポンド、運営費23億7,400万ポンド、利用12億1,600万回、資本支出は更新4億5,500万ポンドと新規投資4億5,700万ポンドの合計。運営費に減価償却費が含まれるかは報告に明記がなく、米国の数字と完全には一致しない可能性があります。",
+    "sources": [
+     [
+      "TfL quarterly performance report, Q4 2024/25",
+      "https://content.tfl.gov.uk/tfl-quarterly-performance-report-q4-2024-25.pdf"
+     ]
+    ]
+   }
+  },
+  "atlanta": {
+   "opened": {
+    "status": "value",
+    "value": "1979",
+    "value_ja": "1979年",
+    "detail": "The first section, on the East Line between Avondale and Georgia State, opened on June 30, 1979. The last major extension, to North Springs, opened on December 16, 2000.",
+    "detail_ja": "最初の区間であるイースト線のアボンデール〜ジョージア・ステート間が1979年6月30日に開業。最後の大きな延伸はノース・スプリングスまで（2000年12月16日）。",
+    "sources": [
+     [
+      "MARTA rail (Wikipedia)",
+      "https://en.wikipedia.org/wiki/MARTA_rail"
+     ],
+     [
+      "Atlanta (UrbanRail.Net)",
+      "https://www.urbanrail.net/am/atla/atlanta.htm"
+     ]
+    ]
+   },
+   "shared": {
+    "status": "none",
+    "value": "No",
+    "value_ja": "なし",
+    "detail": "MARTA's four lines run on MARTA's own track. The Blue and Green lines share the east-west trunk with each other, and the Red and Gold lines share the north-south trunk.",
+    "detail_ja": "MARTAの4路線はMARTA専用の線路を走ります。ブルーラインとグリーンラインは東西の幹線を、レッドラインとゴールドラインは南北の幹線を互いに共用しています。",
+    "sources": [
+     [
+      "MARTA rail (Wikipedia)",
+      "https://en.wikipedia.org/wiki/MARTA_rail"
+     ]
+    ]
+   },
+   "signals": {
+    "status": "value",
+    "value": "Automatic train control",
+    "value_ja": "自動列車制御",
+    "detail": "Trains run under automatic train control with an operator on board who can drive manually if it fails. A contract to upgrade train control was awarded in 2011, and the new systems passed fleet testing in 2015.",
+    "detail_ja": "列車は自動列車制御で走り、故障時には乗務している運転士が手動で運転できます。列車制御の更新契約は2011年に結ばれ、新しい装置は2015年に車両での試験に合格しました。",
+    "sources": [
+     [
+      "Atlanta Metro Rail Project (Railway Technology)",
+      "https://www.railway-technology.com/projects/atlantametrorail/"
+     ],
+     [
+      "MARTA rail (Wikipedia)",
+      "https://en.wikipedia.org/wiki/MARTA_rail"
+     ]
+    ]
+   },
+   "slow_zones": {
+    "status": "not_published",
+    "value": "Not published",
+    "value_ja": "公表なし",
+    "detail": "We found no regular public report of how much track is under speed restrictions.",
+    "detail_ja": "速度制限がかかっている線路の割合について、定期的な公表は見つかりませんでした。",
+    "sources": []
+   },
+   "rider_times": {
+    "status": "value",
+    "value": "Frequency, exact first and last trains",
+    "value_ja": "運転間隔（始発・終電は時刻を表示）",
+    "as_of": "August 2024",
+    "as_of_ja": "2024年8月",
+    "detail": "MARTA's rail timetable gives clock times for first and last trains at certain stations. For the rest of the day it gives how often trains run.",
+    "detail_ja": "MARTAの鉄道時刻表は、一部の駅の始発と終電の時刻を示します。それ以外の時間帯は運転間隔のみです。",
+    "sources": [
+     [
+      "MARTA rail timetable",
+      "https://itsmarta.com/uploadedFiles/MARTA_101/System_Information/Rail%20Timetable.pdf"
+     ]
+    ]
+   },
+   "funding": {
+    "scope": "MARTA rail (heavy rail) only",
+    "scope_ja": "MARTAの鉄道（重軌条鉄道）のみ",
+    "period": "2024",
+    "period_ja": "2024年",
+    "currency": "USD",
+    "fares": 41025989,
+    "operating": 276701180,
+    "trips": 31126899,
+    "capital": 166053177,
+    "note": "National Transit Database, heavy rail, report year 2024. Operating costs exclude depreciation, as the NTD reports them. Capital is the sum of the NTD's rail capital categories.",
+    "note_ja": "全米交通データベース（NTD）、重軌条鉄道、2024年度報告。運営費はNTDの報告どおり減価償却費を含みません。資本支出はNTDの鉄道関連の資本項目の合計です。",
+    "sources": [
+     [
+      "NTD 2024 agency profile: Metropolitan Atlanta Rapid Transit Authority",
+      "https://www.transit.dot.gov/sites/fta.dot.gov/files/transit_agency_profile_doc/2024/40022.1.pdf"
+     ]
+    ]
+   }
+  }
+ }
+}

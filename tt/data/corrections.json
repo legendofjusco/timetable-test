@@ -1,0 +1,48 @@
+{
+ "_about": "The public corrections log (corrections.html), newest first. date: YYYY-MM-DD, or YYYY-MM when the day isn't known. city: a city id, or empty for the whole site. Add an entry for every fix that changed a published number.",
+ "contact": "corrections@neon-avocado.com",
+ "entries": [
+  {
+   "date": "2026-11-22",
+   "city": "",
+   "en": "The grade now has a fourth measure, long waits, worth 10 points. It counts waits of more than 15 minutes between trains at each line's busiest station that the timetable didn't promise, per day in each direction. Trains that ran now counts for 40 points instead of 50. A missed train costs riders far more on a line with a train every 10 minutes than on one with a train every 2, and this measure counts that. Every city's last week was rescored, and most grades changed. The method is on the How it works page. Grades for the week of November 15 to 21, before and after: Atlanta B 80.4 to C 76.2, Boston C 71.1 to D 69.3, New York B 80.5 to C 77.6, Washington DC A 90.4 to B 88.1, London F 59.7 to D 64.5. Every other city kept its letter.",
+   "ja": "評価に4つ目の指標「長い待ち」を加え、配分は10点です。各路線で最も列車の多い駅で、ダイヤにない15分を超える列車の間隔を、1日・片方向あたりで数えます。運行した電車の配分は50点から40点になりました。1本の欠便が乗客に与える影響は、2分ごとの路線より10分ごとの路線のほうがはるかに大きく、この指標はその差を数えます。全都市の直近1週間を採点し直し、ほとんどの評価が変わりました。方法は「評価の根拠」のページにあります。11月15日〜21日の週の評価（変更前→変更後）：アトランタ B 80.4→C 76.2、ボストン C 71.1→D 69.3、ニューヨーク B 80.5→C 77.6、ワシントンDC A 90.4→B 88.1、ロンドン F 59.7→D 64.5。ほかの都市の評価は変わりませんでした。"
+  },
+  {
+   "date": "2026-10-24",
+   "city": "chicago",
+   "en": "Since October 21 the Yellow Line showed no trains at Oakton-Skokie, even though its trains were running. CTA's live feed began naming Oakton-Skokie as the next station for whole trips, and our scoring waited for the next station to change. Each trip between the two terminals now counts as passing Oakton-Skokie at its timetabled time after leaving the terminal. The last week was rescored.",
+   "ja": "10月21日以降、イエローラインの列車は運行していたにもかかわらず、オークトン・スコーキー駅で列車がゼロと表示されていました。CTAのリアルタイムデータが、運行全体を通して次の駅をオークトン・スコーキーと示すようになり、採点が次の駅の変化を待っていたためです。現在は、両端の駅の間の運行1回ごとに、始発駅を出てから時刻表どおりの時間にオークトン・スコーキーを通過したと数えています。直近1週間を採点し直しました。"
+  },
+  {
+   "date": "2026-10-24",
+   "city": "chicago",
+   "en": "Purple Line stations in Evanston showed about a third of trains missing on weekdays. CTA's timetable files trains in both directions under one direction, so northbound Linden shuttles were compared with the wrong trains. Trips are now sorted by the way they actually run, for every city. The last week was rescored.",
+   "ja": "パープルラインのエバンストン地区の駅で、平日に約3分の1の列車が欠けているように表示されていました。CTAの時刻表が両方向の列車を同じ方向として登録しているため、北行きのリンデン行きシャトルが別の列車と比べられていました。現在は全都市で、便を実際に走る向きで分けています。直近1週間を採点し直しました。"
+  },
+  {
+   "date": "2026-10-21",
+   "city": "sanfrancisco",
+   "en": "BART Yellow Line trains ending at San Bruno and Pittsburg/Bay Point, and WMATA Yellow Line trains turning at Mt Vernon Sq, weren't counted at the last station of their run. Fixed, and the last week was rescored.",
+   "ja": "サンブルーノ駅とピッツバーグ／ベイポイント駅が終点のBARTイエローラインの列車、およびマウントバーノン・スクエア駅で折り返すWMATAイエローラインの列車が、運行の最後の駅で数えられていませんでした。修正し、直近1週間を採点し直しました。"
+  },
+  {
+   "date": "2026-10",
+   "city": "sanfrancisco",
+   "en": "The \"This week\" cards gave every award to the same line, because the minimum-trips rule was set for much bigger systems. The rule now scales with the size of the system, and a city needs at least two eligible lines before any card is shown.",
+   "ja": "「今週」のカードで、すべての項目に同じ路線が選ばれていました。最低運行本数の基準が大規模な路線網向けに設定されていたためです。基準を路線網の規模に合わせて調整し、対象となる路線が2つ以上ある場合にだけカードを表示するようにしました。"
+  },
+  {
+   "date": "2026-10",
+   "city": "sanfrancisco",
+   "en": "A day was scored before it had finished, which produced an incomplete result for October 12. It was removed and the following day rescored. The nightly update now runs at 5:30 Chicago time and only scores days that have ended.",
+   "ja": "終わっていない日を採点してしまい、10月12日分が不完全な結果になっていました。その結果を削除し、翌日分を採点し直しました。毎晩の更新はシカゴ時間の5時30分に変更し、終わった日だけを採点するようにしました。"
+  },
+  {
+   "date": "2026-10",
+   "city": "sanfrancisco",
+   "en": "The first days showed 0% coverage even though the live data had been collected, because of an error in how the scoring read BART's data. Fixed, and the affected days were rescored.",
+   "ja": "リアルタイムのデータは記録できていたにもかかわらず、最初の数日の記録率が0%と表示されていました。BARTのデータの読み取り方に誤りがあったためです。修正し、該当する日を採点し直しました。"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# your own settings and keys: never commit these
+config.json
+config-patch.json
+*.env
+
+# collected data, downloaded timetables and the built site
+/data/
+/site/
+/site-art/
+/publish/
+/sample-data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
