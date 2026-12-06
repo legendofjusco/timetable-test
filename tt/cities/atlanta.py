@@ -17,11 +17,13 @@ CITY = {
     "agency": "Metropolitan Atlanta Rapid Transit Authority",
     "tz": "America/New_York", "service_day_start_h": 3,
     "line_word": "Line",                    # "Red Line"
-    # lateness from MARTA's own DELAY figure, from November 29, 2026 (days before then show no lateness)
+    # lateness from MARTA's own DELAY figure, collected from the evening of November 30, 2026: days before December 1
+    # aren't counted for lateness
+    "delays_from": "2026-12-01",
     "delay_label": "Late trains",
     "delay_what": "of trains MARTA's live data showed more than 5 minutes late at any point. MARTA's figure sometimes holds "
                   "values that can't be right, such as a train 78 minutes early. Values more than 5 minutes early or more than "
-                  "60 minutes late are left out. Measured from November 29, 2026",
+                  "60 minutes late are left out. Measured from December 1, 2026",
     "gtfs_refresh_days": 1,
     "attribution_label": "Atlanta data",
     "attribution": "Let it be known throughout the five-county realm that all data herein concerning MARTA rail, including train "
@@ -47,7 +49,7 @@ CITY = {
     "schedule_name_ja": "MARTAのGTFS時刻表",
     "delay_label_ja": "遅れた列車",
     "delay_what_ja": "MARTAのリアルタイムデータで、一度でも5分を超える遅れと示された列車の割合。MARTAの数字には、78分の早着のようにありえない値が含まれることがあり、"
-                     "5分を超える早着や60分を超える遅れの値は除外しています。2026年11月29日から計測",
+                     "5分を超える早着や60分を超える遅れの値は除外しています。2026年12月1日から計測",
     "delay_short_ja": "5分超の遅れ（MARTAの数字）",
     "how_seen_ja": "MARTAの鉄道リアルタイム到着サービスは1分ごとに、運行中のすべての列車について、この先の各駅への到着予測を返します。"
                    "各列車の次の駅は、最も早く到着すると予測された駅です。",

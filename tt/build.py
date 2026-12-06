@@ -192,7 +192,8 @@ def load_days(root, cid):
 
 
 def measures(day_list, lid):
-    s = dict(del_num=0, del_den=0, ew_obs=0.0, ew_sched=0.0, ew_w=0, bunch_n=0, bunch_den=0, runs=0, delayed=0, trips=0, alerts=0)
+    s = dict(del_num=0, del_den=0, ew_obs=0.0, ew_sched=0.0, ew_w=0, bunch_n=0, bunch_den=0, runs=0, delayed=0, trips=0, alerts=0,
+             d_runs=0)
     elig = False
     lw, lw_days, worst, unp, unp_dirs = [0, 0], 0, None, 0, 0
     for d in day_list:
@@ -208,18 +209,22 @@ def measures(day_list, lid):
             worst = dict(w_, date=d["date"], line=lid)
         for k in ("del_num", "del_den", "ew_obs", "ew_sched", "ew_w", "bunch_n", "bunch_den"):
             s[k] += L[k]
-        s["runs"] += L["runs_seen"]; s["delayed"] += L["runs_delayed"]; s["trips"] += L["sched_trips"]
+        s["runs"] += L["runs_seen"]; s["trips"] += L["sched_trips"]
         s["alerts"] += len(L.get("alerts", []))
-        if L.get("no_delays"):
-            s["no_delays"] = True
+        # lateness counts only from the day a city's lateness was first measured (Atlanta: December 1, 2026)
+        since = CITIES[d["city"]].CITY.get("delays_from", "") if d.get("city") in CITIES else ""
+        if d["date"] >= since:
+            s["d_runs"] += L["runs_seen"]; s["delayed"] += L["runs_delayed"]
+            if L.get("no_delays"):
+                s["no_delays"] = True
         elig = elig or L.get("bunch_eligible")
     m = {
         "delivered": s["del_num"] / s["del_den"] if s["del_den"] else None,
         "excess_wait": max(0.0, (s["ew_obs"] - s["ew_sched"]) / s["ew_w"] / 60) if s["ew_w"] else None,
         "bunching": (s["bunch_n"] / s["bunch_den"] if s["bunch_den"] else 0.0) if elig else None,
-        "delays": s["delayed"] / s["runs"] if s["runs"] and not s.get("no_delays") else None,
+        "delays": s["delayed"] / s["d_runs"] if s["d_runs"] and not s.get("no_delays") else None,
         "alerts": s["alerts"], "trips": s["trips"], "sched_events": s["del_den"], "seen_events": s["del_num"],
-        "runs": s["runs"], "runs_delayed": s["delayed"], "bunch_n": s["bunch_n"], "bunch_den": s["bunch_den"],
+        "runs": s["runs"], "runs_delayed": s["delayed"], "delay_runs": s["d_runs"], "bunch_n": s["bunch_n"], "bunch_den": s["bunch_den"],
         "gap": sched_gap(day_list, lid),
         "long_waits": lw if lw_days else None, "worst_wait": worst,
         "longwait": unp / unp_dirs if unp_dirs else None, "unpromised": unp,
@@ -306,10 +311,10 @@ def history_all_html(graded, found):
     aria = tr("Every system's score over time", "全都市の得点の推移")
     svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(aria)}" '
            f'style="width:100%;height:auto;font:500 11px var(--mono);fill:var(--muted)">{grid}{lines}{lab}{xl}</svg>')
-    lede = tr("Each system's score for the 7 days ending each day, from its first full week, worked out the same way as the ranking. "
-              "A change to the method can show as a step: long waits count from November 22, 2026.",
-              "各都市の、その日までの7日間の得点です。最初の1週間がそろった日から、ランキングと同じ方法で計算しています。"
-              "採点方法の変更は段差として現れることがあります。長い待ちは2026年11月22日から評価に含めています。")
+    lede = tr("Each line is one system. Each dot is its score for the 7 days before that day, starting after its first full week. "
+              "Starting November 22, 2026, scores also count long waits. So a line can jump on that day even if service didn't change.",
+              "線は1つの都市を表します。各点は、その日までの7日間の得点です。最初の1週間がそろった日から始まります。"
+              "2026年11月22日からは、長い待ちも得点に入れています。そのため、運行が変わっていなくても、その日に線が上下することがあります。")
     return f'<section><h2>{tr("Over time", "これまでの推移")}</h2><p class="lede">{lede}</p><div class="chart">{svg}</div></section>'
 
 
@@ -344,12 +349,14 @@ def history_html(days, lids, color, pending=False):
     xl = "".join(f'<text x="{X(d):.1f}" y="{H - 6}" text-anchor="{"start" if d == pts[0][0] else "end" if d == pts[-1][0] else "middle"}">{esc(day_label(d))}</text>' for d in marks)
     first, last = pts[0][1], pts[-1][1]
     lo, hi = min(pts, key=lambda x: x[1]), max(pts, key=lambda x: x[1])
-    lede = tr(f"Each point is the score for the 7 days ending that day, worked out the same way as the current grade. "
-              f"It was {first:.1f} on {day_label(pts[0][0])} and is {last:.1f} now. Highest {hi[1]:.1f} ({day_label(hi[0])}), lowest {lo[1]:.1f} ({day_label(lo[0])}). "
-              f"A change to the method can show as a step: long waits count from November 22, 2026.",
-              f"各点は、その日までの7日間の得点で、現在の評価と同じ方法で計算しています。"
-              f"{day_label(pts[0][0])}は{first:.1f}点、現在は{last:.1f}点。最高{hi[1]:.1f}点（{day_label(hi[0])}）、最低{lo[1]:.1f}点（{day_label(lo[0])}）。"
-              f"採点方法の変更は段差として現れることがあります。長い待ちは2026年11月22日から評価に含めています。")
+    lede = tr(f"Each dot is the score for the 7 days before that day. "
+              f"It was {first:.1f} on {day_label(pts[0][0])} and is {last:.1f} now. "
+              f"The best week ended {day_label(hi[0])} ({hi[1]:.1f}). The worst week ended {day_label(lo[0])} ({lo[1]:.1f}). "
+              f"Starting November 22, 2026, scores also count long waits. So the line can jump on that day even if service didn't change.",
+              f"各点は、その日までの7日間の得点です。"
+              f"{day_label(pts[0][0])}は{first:.1f}点で、今は{last:.1f}点です。"
+              f"いちばん良かった週は{day_label(hi[0])}まで（{hi[1]:.1f}点）、いちばん悪かった週は{day_label(lo[0])}まで（{lo[1]:.1f}点）です。"
+              f"2026年11月22日からは、長い待ちも得点に入れています。そのため、運行が変わっていなくても、その日に線が上下することがあります。")
     svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{tr("Score over time", "得点の推移")}" style="width:100%;height:auto;font:500 11px var(--mono);fill:var(--muted)">'
            f'{grid}<path d="{path}" fill="none" stroke="{color}" stroke-width="2" stroke-linejoin="round"/>{dots}{xl}</svg>')
     return f'<section><h2>{tr("Over time", "これまでの推移")}</h2><p class="lede">{lede}</p><div class="chart">{svg}</div></section>'
@@ -1583,8 +1590,8 @@ def build_city(city, days, root, out, ctx):
         if elig[dl]["delays"]:
             dm_ = elig[dl]
             add(tr("Most delays", "遅延 最多"), dl, pct(dm_["delays"]),
-                tr(f"{C['delay_what']} ({fmt_n(dm_['runs_delayed'])} of {fmt_n(dm_['runs'])})",
-                   f"{field(C, 'delay_what')}（{fmt_n(dm_['runs'])}本中{fmt_n(dm_['runs_delayed'])}本）"), f"{dl}/index.html")
+                tr(f"{C['delay_what']} ({fmt_n(dm_['runs_delayed'])} of {fmt_n(dm_['delay_runs'])})",
+                   f"{field(C, 'delay_what')}（{fmt_n(dm_['delay_runs'])}本中{fmt_n(dm_['runs_delayed'])}本）"), f"{dl}/index.html")
         al = max(elig, key=lambda k: elig[k]["alerts"])
         if elig[al]["alerts"]:
             na = elig[al]['alerts']
