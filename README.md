@@ -4,9 +4,10 @@ Rail systems graded against their own published timetables. Every minute it reco
 agency's own live data. Then it checks each day against the timetable the agency published for that day. It runs live at
 [neon-avocado.com/transit](https://neon-avocado.com/transit/).
 
-Cities so far: Chicago (CTA 'L'), New York (Subway), Washington DC (Metrorail), San Francisco (BART), Boston (MBTA
-subway), Atlanta (MARTA rail), Minneapolis (METRO light rail), London (Underground), Tokyo (Tokyo Metro and Toei),
-Yokohama (Municipal Subway), and Sydney (Sydney Trains and Metro).
+Graded so far: Chicago (CTA 'L'), New York (MTA Subway), Washington DC (WMATA rail), San Francisco (BART), Boston
+(MBTA subway), Atlanta (MARTA rail), London (Underground), Tokyo (Toei Subway), Yokohama (Yokohama Municipal Subway),
+and Sydney (Sydney Trains and Metro). Minneapolis (METRO light rail) is collecting its first week of data. The code for
+Denver (RTD rail) is here but switched off while RTD rebuilds its downtown tracks.
 
 ## How a grade is made
 
@@ -50,11 +51,11 @@ Keys are free from each agency:
 | --- | --- | --- |
 | Chicago | `api_key` | CTA Train Tracker API: transitchicago.com/developers |
 | Washington DC | `api_key` | WMATA: developer.wmata.com |
-| Tokyo, Yokohama | `consumer_key` | ODPT: developer.odpt.org (approval can take a few days) |
+| Tokyo (Toei), Yokohama | `consumer_key` | ODPT: developer.odpt.org (approval can take a few days) |
 | Sydney | `api_key` | Transport for NSW Open Data Hub: opendata.transport.nsw.gov.au |
 | London | `api_key` | TfL Unified API: api-portal.tfl.gov.uk |
 | Atlanta | `api_key` | MARTA: itsmarta.com/developer-reg-rtt.aspx |
-| New York, San Francisco, Boston, Minneapolis | none | |
+| New York, San Francisco, Boston, Minneapolis, Denver | none | |
 
 On a server, `deploy/setup.sh` installs everything, runs the collector as a service, and schedules the nightly job.
 `deploy/publish-setup.sh` asks for a Cloudflare account and token once and keeps them in a file only the server can read.
